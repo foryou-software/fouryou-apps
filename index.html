@@ -2,7 +2,7 @@
 <html lang="es" data-theme="dark" data-lang="es" data-lang-lock>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1QLovZripRd/y4+H2jhqftVBqjBFN3hCbI1o5NFMgL8=' 'sha256-ByB1Dg1e8W4YjdRbN6VRfNA5HJGEGAHX97qm9egBWDg='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1QLovZripRd/y4+H2jhqftVBqjBFN3hCbI1o5NFMgL8=' 'sha256-Sed1s7jTLDkoEtDhRQ2fVBpIzuuAPWhcHZ0BwFy9xtk=' 'sha256-3TWuY6I7Ck8it9beqNhYQz8PKwKMCkIoZqSt+hcaCmQ='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FOURYOU · Apps para parejas, amigos y familia</title>
 <meta name="description" content="Apps para parejas, amigos y familia: cartas de deseo (4U Sync), un juego de preguntas (4U Spark) y acompañar el ciclo de tu pareja (4U Orbit). Pago único.">
@@ -13,7 +13,7 @@
 <link rel="canonical" href="https://fouryou.io/">
 <link rel="alternate" hreflang="es" href="https://fouryou.io/">
 <link rel="alternate" hreflang="en" href="https://fouryou.io/en/">
-<link rel="alternate" hreflang="x-default" href="https://fouryou.io/">
+<link rel="alternate" hreflang="x-default" href="https://fouryou.io/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FOURYOU">
 <meta property="og:title" content="FOURYOU · Apps para parejas, amigos y familia">
@@ -105,7 +105,8 @@
 :root[data-theme="light"] .qbtn.s{color:#1B62C8;border-color:rgba(27,98,200,.4)}
 :root[data-theme="light"] .hint-ptr{background:#0F1318;color:#F2F4F7}
 :root[data-theme="light"] .win-gold .apph .wm{color:#8A6A10}
-:root[data-theme="light"] .gold-win .chip span{background:rgba(255,255,255,.85);color:#8A6A10}
+:root[data-theme="light"] .gold-win .chip span{background:#FFFFFF;color:#7A5C0C}
+:root[data-theme="light"] .count{color:#B02E45;border-color:rgba(176,46,69,.4)}
 :root[data-theme="light"] .sp-sq,:root[data-theme="light"] .h-ic,:root[data-theme="light"] .sp-tab .sq,:root[data-theme="light"] .pine-sq,:root[data-theme="light"] .win-badge,:root[data-theme="light"] .spv-card{border-color:rgba(var(--hue-rgb),.4)}
 :root[data-theme="light"] .win-orbit{--orbit-4:#5A3A8C;--ph-m:#9E3D5C;--ph-f:#2E7A5E;--ph-o:#8A5E0E;--ph-l:#5F55A0}
 :root[data-theme="light"] .tgl .tl{color:#1B7A55}
@@ -116,8 +117,9 @@
 
 
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:background-color .5s ease,color .5s ease}
+html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+:is(main,section)[tabindex="-1"]:focus{outline:none}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:var(--f-body);font-size:1rem;line-height:1.5;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;transition:background-color .5s ease,color .5s ease}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
 svg{display:block}
@@ -156,9 +158,7 @@ svg{display:block}
 @keyframes fyPara{from{transform:translateX(4%)}to{transform:translateX(-6%)}}
 @keyframes fyGlow{0%,100%{opacity:.5}50%{opacity:1}}
 @keyframes fyFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes fyTimer{from{stroke-dashoffset:0}to{stroke-dashoffset:113}}
 @keyframes fyShimmer{from{transform:translateX(-70%) skewX(-14deg)}to{transform:translateX(170%) skewX(-14deg)}}
-@keyframes fyHeader{from{background:rgba(7,8,11,0);border-color:rgba(255,255,255,0)}to{background:var(--hdr);border-color:var(--line)}}
 @keyframes fyCue{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 @keyframes fyBeam{from{transform:translateX(-120%)}to{transform:translateX(220%)}}
 @keyframes fyEmber{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-6px);opacity:1}}
@@ -181,9 +181,11 @@ svg{display:block}
 .rv-4{animation-range:entry 16% entry 58%}
 .rv-win{animation:fyWin 1ms linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
 .rv-pop{animation:fyPop 1ms linear both;animation-timeline:view();animation-range:entry 5% entry 45%}
+:is(.rv,.rv-1,.rv-2,.rv-3,.rv-4,.rv-win,.rv-pop):focus-within{animation:none}
 @supports (animation-timeline: scroll()){
   #fy-progress{animation:fyScaleX 1ms linear both;animation-timeline:scroll(root)}
-  .hdr{animation:fyHeader 1ms linear both;animation-timeline:scroll(root);animation-range:0px 140px}
+  :root .hdr{background:transparent;border-bottom-color:transparent}
+  .hdr::before{content:"";position:absolute;inset:0 0 -1px;z-index:-1;pointer-events:none;background:var(--hdr);border-bottom:1px solid var(--line);animation:fyFade 1ms linear both;animation-timeline:scroll(root);animation-range:0px 140px}
   .cue{animation:fyOut 1ms linear both;animation-timeline:scroll(root);animation-range:0px 160px}
 }
 
@@ -211,7 +213,7 @@ svg{display:block}
 .lang :is(button,a)::after{content:"";position:absolute;inset:-4px -2px}
 .lang :is(button,a):focus-visible{outline:2px solid var(--txt);outline-offset:1px}
 [data-lang="es"] .lang [data-lb="es"],[data-lang="en"] .lang [data-lb="en"]{color:var(--txt)}
-.theme{all:unset;cursor:pointer;width:40px;height:40px;border:1px solid var(--line2);border-radius:8px;display:grid;place-items:center;color:var(--mut);transition:color .3s ease,border-color .3s ease,scale var(--dur-press) var(--ease-out);position:relative;overflow:hidden}
+.theme{all:unset;cursor:pointer;width:44px;height:44px;border:1px solid var(--line2);border-radius:8px;display:grid;place-items:center;color:var(--mut);transition:color .3s ease,border-color .3s ease,scale var(--dur-press) var(--ease-out);position:relative;overflow:hidden}
 @media (hover:hover){.theme:hover{color:var(--txt);border-color:var(--line3)}}
 .theme:active{scale:.94}
 .theme:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
@@ -229,6 +231,10 @@ svg{display:block}
 :root.vt-lang::view-transition-new(root){animation:fyFade .32s ease both}
 :root.vt-theme::view-transition-old(root){animation:fyOut .48s ease both}
 :root.vt-theme::view-transition-new(root){animation:fyFade .48s ease both}
+:root.vt-theme *,:root.vt-theme *::before,:root.vt-theme *::after{transition:none !important}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto;types:nav}}
+:root:active-view-transition-type(nav)::view-transition-old(root){animation:fyOut .22s ease both}
+:root:active-view-transition-type(nav)::view-transition-new(root){animation:fyFade .22s ease both}
 
 
 
@@ -243,7 +249,7 @@ svg{display:block}
 .h1 .ln:nth-child(2)>span{animation-delay:.2s}
 .h1 .ln:nth-child(1)>span{animation-delay:.08s}
 .hero-p{flex:1 1 300px;min-width:min(300px,100%);max-width:40ch;animation:fyFade 1s ease .5s both}
-.hero-p .lead{font-size:clamp(15px,1.4vw,17px)}
+.hero-p .lead{font-size:clamp(.9375rem,1.4vw,1.0625rem)}
 .hero-p .strong{color:var(--txt);font-size:14px;font-weight:600;margin:16px 0 0}
 
 .sym-spark .embers{animation:fyEmber 3.8s ease-in-out infinite}
@@ -283,7 +289,7 @@ svg{display:block}
 .sp-wm .a{color:var(--ink)}
 .s-gold .blur{filter:blur(9px);opacity:.55}
 .sp-frase{font-family:var(--f-display);font-weight:700;letter-spacing:-0.02em;font-size:clamp(20px,2.4vw,32px);line-height:1.15;margin:0;max-width:22ch;text-wrap:balance}
-.sp-sub{color:var(--mut);font-size:15px;line-height:1.6;margin:0;max-width:44ch;text-wrap:pretty}
+.sp-sub{color:var(--mut);font-size:.9375rem;line-height:1.6;margin:0;max-width:44ch;text-wrap:pretty}
 .sp-link{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--txt);margin-top:6px;border-bottom:1px solid var(--line3);padding-bottom:2px;align-self:flex-start;transition:color .3s ease,border-color .3s ease;position:relative}
 .sp-link::after{content:"";position:absolute;inset:-12px -8px}
 .sp-link svg{transition:translate .3s var(--ease)}
@@ -341,7 +347,7 @@ svg{display:block}
   .sp-kicker{font-size:10px;letter-spacing:.18em}
   .sp-wm{font-size:24px}
   .sp-frase{font-size:19px}
-  .sp-sub{font-size:14px}
+  .sp-sub{font-size:.875rem}
   .sp-tab{flex-direction:column;align-items:center;gap:6px;padding:10px 4px;text-align:center;min-height:0}
   .sp-tab .tv{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
   .sp-tab .tn{font-size:12px}
@@ -359,14 +365,14 @@ svg{display:block}
 .prin-side{flex:1 1 300px;min-width:min(300px,100%);position:sticky;top:104px}
 .prin-side .kicker{margin-bottom:22px}
 .prin-side h2{font-size:clamp(32px,3.6vw,52px);line-height:1.06;margin:0 0 18px}
-.prin-side .lead{font-size:15.5px;line-height:1.65;max-width:38ch}
+.prin-side .lead{font-size:.969rem;line-height:1.65;max-width:38ch}
 .prin-list{flex:1.4 1 480px;min-width:min(480px,100%);counter-reset:p}
 .pr{position:relative;border-top:1px solid var(--line2);padding:26px 0 30px;display:flex;gap:clamp(18px,3vw,36px);align-items:baseline}
 .pr:last-child{border-bottom:1px solid var(--line2)}
 .pr::before{content:"";position:absolute;top:-1px;left:0;height:1px;width:100%;background:var(--rule);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .pr .n{font-family:var(--f-mono);font-size:12px;color:var(--dim);transition:color .4s ease;flex:none;width:2ch}
 .pr h3{font-family:var(--f-display);font-weight:600;letter-spacing:-0.01em;font-size:clamp(19px,2vw,24px);margin:0 0 10px}
-.pr p{color:var(--mut);font-size:14.5px;line-height:1.65;margin:0;max-width:62ch;text-wrap:pretty}
+.pr p{color:var(--mut);font-size:.906rem;line-height:1.65;margin:0;max-width:62ch;text-wrap:pretty}
 .pr .a-sync{color:var(--sync-ink)}.pr .a-spark{color:var(--spark-ink)}.pr .a-orbit{color:var(--orbit-ink)}
 @media (hover:hover) and (pointer:fine){.pr:hover::before{transform:scaleX(1)}.pr:hover .n{color:var(--txt)}}
 
@@ -374,23 +380,28 @@ svg{display:block}
 .room{position:relative;scroll-margin-top:72px}
 .room-glow{position:absolute;inset:0;pointer-events:none;animation:fyFade 1ms linear both;animation-timeline:view();animation-range:cover 0% cover 35%}
 .ghost{position:absolute;top:6%;font-family:var(--f-display);font-weight:700;font-size:clamp(120px,19vw,270px);letter-spacing:-0.03em;color:transparent;-webkit-text-stroke:1px rgba(var(--hue-rgb),var(--ghost-a));user-select:none;pointer-events:none;white-space:nowrap;animation:fyPara 1ms linear both;animation-timeline:view();animation-range:cover 0% cover 100%;line-height:1}
-.room-in{position:relative;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,120px);display:flex;flex-wrap:wrap;gap:clamp(40px,5vw,80px);align-items:center}
-.room-in.rev{flex-wrap:wrap-reverse}
-.room-copy{flex:1 1 480px;min-width:min(480px,100%)}
-.room-demo{flex:1 1 380px;min-width:min(380px,100%);display:flex;justify-content:center}
+.room-in{position:relative;padding-top:clamp(64px,9vw,120px);padding-bottom:clamp(64px,9vw,120px);display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"ramp" "label" "wm" "h2" "demo" "p" "traits" "stores"}
+.room-copy{display:contents}
+.room-copy>.ramp{grid-area:ramp}.room-copy>.room-label{grid-area:label}.room-copy>.room-wm{grid-area:wm}.room-copy>.room-h2{grid-area:h2}.room-copy>.room-p{grid-area:p}.room-copy>.traits{grid-area:traits}.room-copy>.stores{grid-area:stores}
+.room-demo{grid-area:demo;display:flex;justify-content:center;margin:clamp(14px,4vw,26px) 0 clamp(40px,9vw,56px)}
+@media (min-width:1000px){
+  .room-in{grid-template-columns:minmax(0,1.15fr) minmax(380px,1fr);grid-template-rows:1fr repeat(7,auto) 1fr;column-gap:clamp(40px,5vw,80px);grid-template-areas:". demo" "ramp demo" "label demo" "wm demo" "h2 demo" "p demo" "traits demo" "stores demo" ". demo"}
+  .room-in.rev{grid-template-columns:minmax(380px,1fr) minmax(0,1.15fr);grid-template-areas:"demo ." "demo ramp" "demo label" "demo wm" "demo h2" "demo p" "demo traits" "demo stores" "demo ."}
+  .room-demo{margin:0;align-self:center}
+}
 .ramp{display:flex;gap:6px;margin-bottom:26px;max-width:400px}
 .ramp span{flex:1;height:6px;border-radius:2px;transform-origin:left;animation:fyScaleX 1ms linear both;animation-timeline:view()}
 .ramp span:nth-child(1){animation-range:entry 0% entry 26%}.ramp span:nth-child(2){animation-range:entry 5% entry 31%}.ramp span:nth-child(3){animation-range:entry 10% entry 36%}.ramp span:nth-child(4){animation-range:entry 15% entry 41%}.ramp span:nth-child(5){animation-range:entry 20% entry 46%}.ramp span:nth-child(6){animation-range:entry 25% entry 51%}
 .room-label{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.26em;margin-bottom:18px;text-transform:uppercase}
 .room-wm{font-size:clamp(26px,2.6vw,34px);margin-bottom:14px;display:flex;align-items:center;gap:.28em}
 .room-h2{font-size:clamp(34px,4.4vw,60px);margin:0 0 22px;max-width:17ch}
-.room-p{font-size:16px;max-width:56ch;margin:0 0 36px}
+.room-p{font-size:1rem;max-width:56ch;margin:0 0 36px}
 .traits{display:flex;flex-direction:column}
 .trait{border-top:1px solid rgba(var(--hue-rgb),.2);padding:18px 0;display:flex;gap:16px;align-items:baseline}
 .trait:last-child{border-bottom:1px solid rgba(var(--hue-rgb),.2)}
 .trait .l{font-family:var(--f-mono);font-size:11.5px;flex:none}
 .trait b{display:block;font-weight:600;font-size:15.5px;margin-bottom:4px}
-.trait span.d{display:block;color:var(--mut);font-size:14px;line-height:1.6}
+.trait span.d{display:block;color:var(--mut);font-size:.875rem;line-height:1.6}
 .stores{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px}
 .store{display:inline-flex;align-items:center;gap:10px;min-height:48px;border:1px dashed var(--line3);border-radius:10px;padding:8px 14px 8px 12px;color:var(--txt);background:transparent;cursor:default}
 .store[href]:not([aria-disabled]){border-style:solid;background:var(--surface);cursor:pointer;transition:border-color .3s ease,background-color .3s ease,scale var(--dur-press) var(--ease-out)}
@@ -422,7 +433,7 @@ svg{display:block}
 .win-badge.is-lit{box-shadow:0 0 70px rgba(var(--hue-rgb),.5);border-color:rgba(var(--hue-rgb),.7)}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--elev);color:var(--txt);border:1px solid var(--line3);border-radius:8px;padding:8px 12px;font-size:13px;transition:top .2s var(--ease-out)}
 .skip:focus{top:12px}
-.win{--txt:#F2F4F7;--mut:#9AA3B2;--dim:#68707E;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.10);--line3:rgba(255,255,255,.16);
+.win{--txt:#F2F4F7;--mut:#9AA3B2;--dim:#7A8392;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.10);--line3:rgba(255,255,255,.16);
   color:var(--txt);position:relative;background:var(--wbg);border:1px solid rgba(var(--hue-rgb),.22);border-radius:var(--r-phone);padding:18px 18px 22px;box-shadow:0 30px 80px var(--tile-shadow),0 0 70px rgba(var(--hue-rgb),.10);
   transition:box-shadow .5s ease;overflow:clip;isolation:isolate}
 @media (hover:hover) and (pointer:fine){.win{transform-style:preserve-3d}}
@@ -529,11 +540,10 @@ svg{display:block}
 .qcard.lv-2{background:linear-gradient(165deg,var(--spark-2),var(--spark-1) 40%,var(--spark-0) 90%);border-color:rgba(179,208,255,.55)}
 .qhead{display:flex;justify-content:space-between;align-items:center}
 .qcat{font-family:var(--f-mono);font-size:10px;letter-spacing:.18em;color:var(--spark-5);text-transform:uppercase}
+.qcard.lv-1 .qcat,.qcard.lv-2 .qcat{color:#EAF2FF}
 .timer{position:relative;width:44px;height:44px;display:grid;place-items:center;flex:none}
 .timer svg{position:absolute;inset:0}
 .timer .t{font-family:var(--f-mono);font-size:10.5px;color:var(--spark-5)}
-.timer .ring{animation:fyTimer 60s linear forwards;animation-play-state:paused}
-.timer.is-run .ring{animation-play-state:running}
 .qmid{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
 .qico{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;color:var(--spark-5);background:rgba(179,208,255,.1);border:1px solid rgba(179,208,255,.28)}
 .qtext{font-family:var(--f-display);font-weight:600;letter-spacing:-0.01em;font-size:19px;line-height:1.3;color:#EAF2FF;min-height:74px;text-wrap:balance}
@@ -668,7 +678,7 @@ svg{display:block}
 .casa .kicker{justify-content:center;margin-bottom:18px}
 .casa .kicker::before{display:none}
 .casa h2{font-size:clamp(30px,4vw,52px);line-height:1.08;margin:0 auto 20px;max-width:24ch}
-.casa .lead{font-size:15.5px;line-height:1.65;max-width:58ch;margin:0 auto 48px}
+.casa .lead{font-size:.969rem;line-height:1.65;max-width:58ch;margin:0 auto 48px}
 
 .house{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2);border-radius:26px;overflow:clip;text-align:left;min-height:520px;transition:grid-template-columns .75s var(--ease),grid-template-rows .75s var(--ease);max-width:1080px;margin:0 auto}
 .house[data-open="0"]{grid-template-columns:1.55fr 1fr;grid-template-rows:1.45fr 1fr}
@@ -718,7 +728,7 @@ svg{display:block}
 .foot-brand{display:flex;flex-direction:column;gap:14px;max-width:38ch}
 .foot-brand .brand-name{font-size:14px}
 .foot-brand p{font-size:13.5px;color:var(--mut);line-height:1.6;margin:0}
-.foot-brand a.u{font-size:13.5px;color:var(--txt);border-bottom:1px solid var(--line3);align-self:flex-start;padding-bottom:1px;transition:color .3s ease,border-color .3s ease}
+.foot-brand a.u{position:relative;font-size:13.5px;color:var(--txt);border-bottom:1px solid var(--line3);align-self:flex-start;padding-bottom:1px;transition:color .3s ease,border-color .3s ease}
 .foot-brand a.u:hover{color:var(--mut)}
 .foot-cols{display:flex;gap:64px;flex-wrap:wrap}
 .foot-col{display:flex;flex-direction:column;gap:10px}
@@ -755,7 +765,6 @@ svg{display:block}
   .h1 .ln{display:inline;overflow:visible;padding:0}
   .h1 .ln>span{display:inline;animation:none}
   .h1 .ln:first-child>span::after{content:" "}
-  .h1{animation:fyFade .8s ease .1s both}
   .ghost{display:none}
   .room-label{font-size:10.5px;letter-spacing:.18em}
   .cue{display:none}
@@ -787,16 +796,36 @@ svg{display:block}
   .cue{display:none}
   .hdr-line{opacity:1}
 }
+.rbit::after{content:"rbit"}
+.foot-brand a.u::after{content:"";position:absolute;inset:-12px -8px}
+.faq{position:relative;scroll-margin-top:72px;max-width:var(--wrap);margin:0 auto;padding:clamp(56px,8vw,104px) var(--gut);display:grid;gap:clamp(28px,4vw,56px);interpolate-size:allow-keywords}
+.faq-side .kicker{margin-bottom:22px}
+.faq-side h2{font-size:clamp(32px,3.6vw,52px);line-height:1.06;margin:0 0 18px}
+.faq-side .lead{font-size:.969rem;line-height:1.65;max-width:38ch}
+.qa{border-top:1px solid var(--line2)}
+.qa:last-child{border-bottom:1px solid var(--line2)}
+.qa summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;cursor:pointer;list-style:none;font-family:var(--f-display);font-weight:600;font-size:clamp(1rem,1.5vw,1.125rem);line-height:1.35;color:var(--txt)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:8px;height:8px;margin-right:6px;border-right:1.75px solid var(--mut);border-bottom:1.75px solid var(--mut);rotate:45deg;translate:0 -2px;transition:rotate .25s var(--ease-out),translate .25s var(--ease-out)}
+.qa[open] summary::after{rotate:225deg;translate:0 2px}
+.qa p{margin:0;padding-bottom:20px;color:var(--mut);font-size:.9375rem;line-height:1.65;max-width:62ch;text-wrap:pretty}
+.qa p a{color:var(--txt);text-decoration:underline;text-decoration-color:var(--line3);text-underline-offset:3px}
+.qa::details-content{block-size:0;overflow:clip;transition:block-size .3s var(--ease-out),content-visibility .3s allow-discrete}
+.qa[open]::details-content{block-size:auto}
+@media (min-width:1000px){.faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:start}}
+@media (prefers-reduced-motion:reduce){.qa::details-content,.qa summary::after{transition:none}}
+@media (max-width:300px){:root{--gut:12px}.foot-cols{grid-template-columns:1fr}.hdr .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.lang :is(button,a){min-width:32px;padding:0 6px}.modes.grid{grid-template-columns:1fr}.display{overflow-wrap:anywhere;hyphens:auto}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://fouryou.io/#org","name":"FOURYOU Software","alternateName":"FOURYOU","url":"https://fouryou.io/","logo":"https://fouryou.io/icon-512.png","founder":{"@type":"Person","name":"Eddy Peñaloza"},"areaServed":["IE","MX"],"knowsLanguage":["es","en"]},
+{"@type":"Organization","@id":"https://fouryou.io/#org","name":"FOURYOU Software","alternateName":"FOURYOU","url":"https://fouryou.io/","logo":"https://fouryou.io/icon-512.png","founder":{"@type":"Person","name":"Eddy Peñaloza"},"knowsLanguage":["es","en"]},
 {"@type":"WebSite","@id":"https://fouryou.io/#website","url":"https://fouryou.io/","name":"FOURYOU","inLanguage":["es","en"],"publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","name":"4U Sync","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Un espacio seguro de coincidencias para parejas, amigos y familia: cada quien desliza en privado cartas de deseo y solo se revelan los sí mutuos.","publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","name":"4U Spark","applicationCategory":"GameApplication","operatingSystem":"iOS, Android, Web","description":"Un juego de cartas-pregunta para conocer a alguien de verdad. Se abre y se juega en 5 segundos, sin cuenta.","publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","name":"4U Orbit","applicationCategory":"HealthApplication","operatingSystem":"iOS, Android","description":"Para parejas: ayuda a quien acompaña a entender y anticipar el ciclo menstrual de su pareja para actuar con empatía.","publisher":{"@id":"https://fouryou.io/#org"}}
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4usync/#app","name":"4U Sync","url":"https://fouryou.io/4usync/","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"Un espacio seguro de coincidencias para parejas, amigos y familia: cada quien desliza en privado cartas de deseo y solo se revelan los sí mutuos.","publisher":{"@id":"https://fouryou.io/#org"}},
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uspark/#app","name":"4U Spark","url":"https://fouryou.io/4uspark/","applicationCategory":"GameApplication","operatingSystem":"iOS, Android, Web","description":"Un juego de cartas-pregunta para conocer a alguien de verdad. Se abre y se juega en 5 segundos, sin cuenta.","publisher":{"@id":"https://fouryou.io/#org"}},
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uorbit/#app","name":"4U Orbit","url":"https://fouryou.io/4uorbit/","applicationCategory":"HealthApplication","operatingSystem":"iOS, Android","description":"Para parejas: ayuda a quien acompaña a entender y anticipar el ciclo menstrual de su pareja para actuar con empatía.","publisher":{"@id":"https://fouryou.io/#org"}}
 ]}
 </script>
+<script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a[href^=\"/4u\"], a[href^=\"/legal/\"]"},"eagerness":"moderate"}]}</script>
 </head>
 <body>
 <div id="fy-root">
@@ -818,6 +847,18 @@ svg{display:block}
     <symbol id="sym-4u-wm" viewBox="7 7 50 50"><g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30"/></g></symbol>
     <symbol id="sym-4u" viewBox="0 0 64 64"><g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor"><path d="M10 10v13a7 7 0 0 0 7 7h21M30 10v37a7 7 0 0 0 7 7h10a7 7 0 0 0 7-7V30"/></g></symbol>
     <symbol id="sym-4u-lights" viewBox="0 0 64 64"><g fill="none" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10v13a7 7 0 0 0 7 7h6.5" stroke="#E05A72"/><path d="M30 10v20h8" stroke="#2F82F0"/><path d="M30 36.5V47a7 7 0 0 0 7 7h1.75" stroke="#A87FDB"/><path d="M45.25 54h1.75a7 7 0 0 0 7-7V30" stroke="#D4A017"/></g></symbol>
+    <symbol id="di-phone" viewBox="0 0 24 24"><path d="M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.42 19.42 0 0 1-3.33-2.67m-2.67-3.34a19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91"/><path d="M22 2 2 22"/></symbol>
+    <symbol id="di-tent" viewBox="0 0 24 24"><path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/></symbol>
+    <symbol id="di-chef" viewBox="0 0 24 24"><path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><path d="M6 17h12"/></symbol>
+    <symbol id="di-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+    <symbol id="di-game" viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/></symbol>
+    <symbol id="di-wine" viewBox="0 0 24 24"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></symbol>
+    <symbol id="di-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="di-pot" viewBox="0 0 24 24"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></symbol>
+    <symbol id="di-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+    <symbol id="sq-0" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
+    <symbol id="sq-1" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="sq-2" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
   </defs>
 </svg>
 
@@ -836,7 +877,7 @@ svg{display:block}
         <a href="/" data-lb="es" hreflang="es" lang="es" aria-current="page">ES</a>
         <a href="/en/" data-lb="en" hreflang="en" lang="en">EN</a>
       </span>
-      <button type="button" class="theme" id="fy-theme" aria-label="Cambiar tema" aria-pressed="false" data-al-es="Cambiar tema" data-al-en="Toggle theme">
+      <button type="button" class="theme" id="fy-theme" aria-label="Tema claro" aria-pressed="false" data-al-es="Tema claro" data-al-en="Light theme">
         <svg class="ic-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg class="ic-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
       </button>
@@ -876,7 +917,7 @@ svg{display:block}
         </div>
         <div class="sp-view" aria-hidden="true"><div class="spv-card spv-sync"><div class="spv-top"><span><span data-l="es">Pareja · Carta de deseo</span></span><span class="spv-chip"><span data-l="es">Sí mutuo</span></span></div><div class="spv-t"><span data-l="es">Cita sin teléfonos</span></div><div class="spv-s"><span data-l="es">Solo lo que ambos marcaron se revela.</span></div></div></div>
       </div>
-      <div class="sp-panel s-spark" role="tabpanel" id="sp-p-spark" aria-labelledby="sp-t-spark" data-i="1">
+      <div class="sp-panel s-spark" role="tabpanel" id="sp-p-spark" aria-labelledby="sp-t-spark" inert data-i="1">
         <div class="sp-sym"><span class="sp-halo" aria-hidden="true"></span><span class="sp-sq"><svg class="sym-spark" viewBox="0 0 96 96" fill="none" aria-hidden="true"><rect x="26" y="28" width="44" height="56" rx="12" fill="url(#gEm)" stroke="#2F82F0" stroke-width="1.75"/><g class="embers"><path d="M48 6l3.2 8.4L48 19l-3.2-4.6z" fill="url(#gSh)"/><path d="M35 14l2.6 6.6L35 24l-2.6-3.4z" fill="url(#gSh)" opacity=".85"/><path d="M61 12l2.8 7L61 23l-2.8-4z" fill="url(#gSh)" opacity=".85"/><path d="M42 2l2 5.2L42 10l-2-2.8z" fill="url(#gSh)" opacity=".6"/></g></svg></span></div>
         <div class="sp-copy">
           <div class="sp-kicker"><span data-l="es">App 02 · Encender</span></div>
@@ -887,7 +928,7 @@ svg{display:block}
         </div>
         <div class="sp-view" aria-hidden="true"><div class="spv-card spv-spark"><div class="spv-top"><span><span data-l="es">Fiesta · Pregunta</span></span><svg width="34" height="34" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" stroke="rgba(111,168,255,.25)" stroke-width="3" fill="none"/><circle cx="22" cy="22" r="18" stroke="#6FA8FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="30" transform="rotate(-90 22 22)"/></svg></div><div class="spv-t"><span data-l="es">¿Quién canta más fuerte la letra que peor se sabe?</span></div><div class="spv-s"><span data-l="es">Suave · Media · Intensa</span></div></div></div>
       </div>
-      <div class="sp-panel s-orbit" role="tabpanel" id="sp-p-orbit" aria-labelledby="sp-t-orbit" data-i="2">
+      <div class="sp-panel s-orbit" role="tabpanel" id="sp-p-orbit" aria-labelledby="sp-t-orbit" inert data-i="2">
         <div class="sp-sym"><span class="sp-halo" aria-hidden="true"></span><span class="sp-sq"><svg class="sym-orbit" viewBox="0 0 96 96" fill="none" aria-hidden="true"><circle cx="48" cy="50" r="30" stroke="url(#gOr)" stroke-width="3" fill="none"/><g class="dot"><rect x="62" y="20" width="13" height="13" rx="4.5" fill="#A87FDB" stroke="#E2D2F7" stroke-width="1"/></g></svg></span></div>
         <div class="sp-copy">
           <div class="sp-kicker"><span data-l="es">App 03 · Acompañar</span></div>
@@ -898,12 +939,12 @@ svg{display:block}
         </div>
         <div class="sp-view" aria-hidden="true"><div class="spv-card spv-orbit"><div class="spv-ring"><svg width="64" height="64" viewBox="0 0 112 112"><circle cx="56" cy="56" r="46" stroke="rgba(226,210,247,.14)" stroke-width="9" fill="none"/><circle cx="56" cy="56" r="46" stroke="#CC6A86" stroke-width="9" fill="none" stroke-dasharray="51.6 289" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#5FA88A" stroke-width="9" fill="none" stroke-dasharray="72.3 289" stroke-dashoffset="-51.6" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#E0A85A" stroke-width="9" fill="none" stroke-dasharray="41.3 289" stroke-dashoffset="-123.9" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#8A7FC0" stroke-width="9" fill="none" stroke-dasharray="123.9 289" stroke-dashoffset="-165.2" transform="rotate(-90 56 56)"/><rect x="89" y="25" width="15" height="15" rx="5" fill="#A87FDB" stroke="#E2D2F7" stroke-width="1.2"/></svg><div><div class="spv-ph"><span data-l="es">Folicular</span></div><div class="spv-day"><span data-l="es">DÍA 08</span></div></div></div><div class="spv-s"><span data-l="es">Hoy: ofrece un plan tranquilo y ten a mano lo que la alivia.</span></div></div></div>
       </div>
-      <div class="sp-panel s-gold" role="tabpanel" id="sp-p-gold" aria-labelledby="sp-t-gold" data-i="3">
+      <div class="sp-panel s-gold" role="tabpanel" id="sp-p-gold" aria-labelledby="sp-t-gold" inert data-i="3" data-nosnippet>
         <div class="sp-sym"><span class="sp-halo" aria-hidden="true"></span><span class="sp-sq"><span class="tease" aria-hidden="true"><svg width="150" height="150" aria-hidden="true"><use href="#sym-pine"/></svg></span></span></div>
         <div class="sp-copy">
           <div class="sp-kicker"><span data-l="es">App 04 · Próximamente</span></div>
-          <div class="wm sp-wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true">Xxxx</span></div>
-          <p class="sp-frase"><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
+          <div class="wm sp-wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></div>
+          <p class="sp-frase" aria-hidden="true" data-nosnippet><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
           <p class="sp-sub"><span data-l="es">La cuarta luz de la casa ya se está encendiendo.</span></p>
           <a class="sp-link" href="#proximamente" data-teaser><span data-l="es">Próximos desarrollos</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
@@ -915,7 +956,7 @@ svg{display:block}
       <button type="button" class="sp-tab s-sync is-on" role="tab" id="sp-t-sync" aria-selected="true" aria-controls="sp-p-sync" tabindex="0" data-i="0"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-sync"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Sync</span><span class="tv"><span data-l="es">Coincidir</span></span></span><i class="bar" aria-hidden="true"></i></button>
       <button type="button" class="sp-tab s-spark" role="tab" id="sp-t-spark" aria-selected="false" aria-controls="sp-p-spark" tabindex="-1" data-i="1"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-spark"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Spark</span><span class="tv"><span data-l="es">Encender</span></span></span><i class="bar" aria-hidden="true"></i></button>
       <button type="button" class="sp-tab s-orbit" role="tab" id="sp-t-orbit" aria-selected="false" aria-controls="sp-p-orbit" tabindex="-1" data-i="2"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-orbit"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</span><span class="tv"><span data-l="es">Acompañar</span></span></span><i class="bar" aria-hidden="true"></i></button>
-      <button type="button" class="sp-tab s-gold" role="tab" id="sp-t-gold" aria-selected="false" aria-controls="sp-p-gold" tabindex="-1" data-i="3" data-teaser><span class="sq"><span class="tease" style="filter:blur(5px);animation:none" aria-hidden="true"><svg width="30" height="30" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true">Xxxx</span></span><span class="tv"><span data-l="es">Próximamente</span></span></span><i class="bar" aria-hidden="true"></i></button>
+      <button type="button" class="sp-tab s-gold" role="tab" id="sp-t-gold" aria-selected="false" aria-controls="sp-p-gold" tabindex="-1" data-i="3" data-teaser><span class="sq"><span class="tease" style="filter:blur(5px);animation:none" aria-hidden="true"><svg width="30" height="30" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="tv"><span data-l="es">Próximamente</span></span></span><i class="bar" aria-hidden="true"></i></button>
     </div>
     <div class="stage-line" aria-hidden="true"></div>
   </div>
@@ -933,43 +974,44 @@ svg{display:block}
       <div class="room-label rv"><span data-l="es">App 01 · Coincidir</span></div>
       <div class="wm room-wm rv-1"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Sync</i></div>
       <h2 class="display room-h2 rv-2"><span class="sr-only">4U Sync. </span><span data-l="es">La app que dice lo que no te atreves a decir.</span></h2>
+      <div class="room-demo">
+        <div class="win-wrap rv-win" data-tilt>
+          <div class="win-badge r" aria-hidden="true" style="--wbg:var(--sync-bg);--hue-rgb:224,90,114"><svg width="62" height="62"><use href="#sym-sync"/></svg></div>
+          <div class="win win-sync" id="win-sync">
+            <div class="sb" aria-hidden="true" data-nosnippet><span>19:24</span><span class="bat" style="--b:4px"></span></div>
+            <div class="apph"><div class="wm"><span class="a" style="color:var(--sync)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Sync</i></div><div class="tag"><span data-l="es">Descubran lo que ambos quieren.</span></div></div>
+            <div class="modes" role="radiogroup" aria-label="Modo" id="sy-modes" data-al-es="Modo" data-al-en="Mode">
+              <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" style="--mc:var(--sync-3)"><span class="t"><i></i><span data-l="es">Pareja</span></span><span class="s"><span data-l="es">Citas, planes e intimidad</span></span></button>
+              <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" style="--mc:var(--sync-amigos)"><span class="t"><i></i><span data-l="es">Amigos</span></span><span class="s"><span data-l="es">Planes que por fin pasan</span></span></button>
+              <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" style="--mc:var(--sync-familia)"><span class="t"><i></i><span data-l="es">Familia</span></span><span class="s"><span data-l="es">Rituales y tiempo juntos</span></span></button>
+            </div>
+            <div class="deck-zone">
+            <div class="deck" id="sy-deck" tabindex="0" role="group" aria-label="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-es="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-en="Desire card. Swipe right to say yes, left to pass. Arrow keys work too.">
+              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip" aria-hidden="true"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="es">Sí</span></span><span class="stamp no" aria-hidden="true"><span data-l="es">Paso</span></span></article>
+              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip" aria-hidden="true"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="es">Sí</span></span><span class="stamp no" aria-hidden="true"><span data-l="es">Paso</span></span></article>
+              <article class="dcard"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip" aria-hidden="true"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="es">Sí</span></span><span class="stamp no" aria-hidden="true"><span data-l="es">Paso</span></span></article>
+              <span class="hint-ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v1"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+              <div class="deck-toast" id="sy-toast" aria-hidden="true"><span data-l="es">Nadie ve tus swipes.</span></div>
+            </div>
+            <div class="deck-acts" id="sy-acts"><button type="button" id="sy-no" aria-label="Paso" data-al-es="Paso" data-al-en="Pass"><span data-l="es">Paso</span></button><button type="button" id="sy-yes" aria-label="Sí" data-al-es="Sí" data-al-en="Yes"><span data-l="es">Sí</span></button></div>
+              <p class="sr-only" id="sy-live" role="status"></p>
+            </div>
+            <div class="deck-desc" aria-hidden="true"><svg class="al" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><span data-l="es">Desliza a la derecha para decir sí, a la izquierda para pasar.</span></span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <div class="row" id="sy-story"><div class="lft"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E05A72" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><div><div class="rt"><span data-l="es">Nuestra historia</span><span class="count" id="sy-count" hidden>1</span></div><div class="rs"><span data-l="es">El diario de lo que hicieron realidad</span></div></div></div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9AA3B2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
+            <div class="pay"><span data-l="es">Pago único — sin suscripción</span></div>
+          </div>
+        </div>
+      </div>
       <p class="lead room-p rv-3"><span data-l="es">No es una dating app: es un espacio seguro de coincidencias para parejas, amigos y familia. Cada quien desliza en privado cartas de deseo — citas, viajes, planes, intimidad en pareja (18+) — y solo se revelan los sí mutuos.</span></p>
       <div class="traits">
         <div class="trait rv"><span class="l">A</span><div><b><span data-l="es">Anónimo hasta el match</span></b><span class="d"><span data-l="es">Cartas propias: propone lo que nunca te atreves a decir — anónimo hasta el match. Nadie ve tus swipes.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="es">Del match al plan</span></b><span class="d"><span data-l="es">Swipe privado → match mutuo → conversación guiada → hacerlo realidad → registrarlo en el diario Nuestra historia.</span></span></div></div>
         <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="es">Gratis donde importa</span></b><span class="d"><span data-l="es">Ver un match, leerlo y hablarlo es gratis siempre. Lifetime: Pago único — sin suscripción.</span></span></div></div>
       </div>
-      <div class="stores rv-3" aria-label="Descargar">
+      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
         <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="sync"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="es">Descargar en</span></small><b>App Store</b></span></a>
         <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="sync"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="es">Disponible en</span></small><b>Google Play</b></span></a>
         <span class="store-note"><span data-l="es">Muy pronto en las tiendas</span></span>
-      </div>
-    </div>
-    <div class="room-demo">
-      <div class="win-wrap rv-win" data-tilt>
-        <div class="win-badge r" aria-hidden="true" style="--wbg:var(--sync-bg);--hue-rgb:224,90,114"><svg width="62" height="62"><use href="#sym-sync"/></svg></div>
-        <div class="win win-sync" id="win-sync">
-          <div class="sb"><span>19:24</span><span class="bat" style="--b:4px"></span></div>
-          <div class="apph"><div class="wm"><span class="a" style="color:var(--sync)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Sync</i></div><div class="tag"><span data-l="es">Descubran lo que ambos quieren.</span></div></div>
-          <div class="modes" role="radiogroup" aria-label="Modo" id="sy-modes" data-al-es="Modo" data-al-en="Mode">
-            <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" style="--mc:var(--sync-3)"><span class="t"><i></i><span data-l="es">Pareja</span></span><span class="s"><span data-l="es">Citas, planes e intimidad</span></span></button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" style="--mc:var(--sync-amigos)"><span class="t"><i></i><span data-l="es">Amigos</span></span><span class="s"><span data-l="es">Planes que por fin pasan</span></span></button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" style="--mc:var(--sync-familia)"><span class="t"><i></i><span data-l="es">Familia</span></span><span class="s"><span data-l="es">Rituales y tiempo juntos</span></span></button>
-          </div>
-          <div class="deck-zone">
-          <div class="deck" id="sy-deck" tabindex="0" role="group" aria-label="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-es="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-en="Desire card. Swipe right to say yes, left to pass. Arrow keys work too.">
-            <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes"><span data-l="es">Sí</span></span><span class="stamp no"><span data-l="es">Paso</span></span></article>
-            <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes"><span data-l="es">Sí</span></span><span class="stamp no"><span data-l="es">Paso</span></span></article>
-            <article class="dcard"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="es">Carta de deseo</span></span><span class="dchip"><span data-l="es">Sí mutuo</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="es">Cita sin teléfonos</span></div></div><div class="dsub"><span data-l="es">Solo se revelan los sí mutuos. Nadie ve tus swipes.</span></div></div><span class="stamp yes"><span data-l="es">Sí</span></span><span class="stamp no"><span data-l="es">Paso</span></span></article>
-            <span class="hint-ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v1"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
-            <div class="deck-toast" id="sy-toast" role="status" aria-live="polite"><span data-l="es">Nadie ve tus swipes.</span></div>
-          </div>
-          <div class="deck-acts" id="sy-acts"><button type="button" id="sy-no" aria-label="Paso" data-al-es="Paso" data-al-en="Pass"><span data-l="es">Paso</span></button><button type="button" id="sy-yes" aria-label="Sí" data-al-es="Sí" data-al-en="Yes"><span data-l="es">Sí</span></button></div>
-          </div>
-          <div class="deck-desc" aria-hidden="true"><svg class="al" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span><span data-l="es">Desliza a la derecha para decir sí, a la izquierda para pasar.</span></span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-          <div class="row" id="sy-story"><div class="lft"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#E05A72" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span><div><div class="rt"><span data-l="es">Nuestra historia</span><span class="count" id="sy-count" hidden>1</span></div><div class="rs"><span data-l="es">El diario de lo que hicieron realidad</span></div></div></div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9AA3B2" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></div>
-          <div class="pay"><span data-l="es">Pago único — sin suscripción</span></div>
-        </div>
       </div>
     </div>
   </div>
@@ -978,61 +1020,62 @@ svg{display:block}
   <div class="room-glow" aria-hidden="true"></div>
   <div class="ghost" aria-hidden="true">Spark</div>
   <div class="wrap room-in rev">
-    <div class="room-demo">
-      <div class="win-wrap rv-win" data-tilt>
-        <div class="win-badge l" aria-hidden="true" style="--wbg:var(--spark-bg);--hue-rgb:47,130,240;--float-t:8s;--float-d:.8s"><svg class="sym-spark" width="62" height="62" viewBox="0 0 96 96" fill="none"><rect x="26" y="28" width="44" height="56" rx="12" fill="url(#gEm)" stroke="#2F82F0" stroke-width="1.75"/><g class="embers"><path d="M48 6l3.2 8.4L48 19l-3.2-4.6z" fill="url(#gSh)"/><path d="M35 14l2.6 6.6L35 24l-2.6-3.4z" fill="url(#gSh)" opacity=".85"/><path d="M61 12l2.8 7L61 23l-2.8-4z" fill="url(#gSh)" opacity=".85"/></g></svg></div>
-        <div class="win win-spark" id="win-spark">
-          <div class="sb"><span>21:07</span><span class="bat" style="--b:5px"></span></div>
-          <div class="apph"><div class="wm"><span class="a" style="color:var(--spark)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Spark</i></div><div class="tag"><span data-l="es">Enciendan la conversación.</span></div></div>
-          <div class="wlabel"><span data-l="es">¿Con quién juegan?</span></div>
-          <div class="modes grid" role="radiogroup" aria-label="Modo" id="sp-modes" data-al-es="Modo" data-al-en="Mode">
-            <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" data-q="0" style="--mc:var(--spark-3)"><span class="t"><i></i><span data-l="es">Fiesta</span></span><span class="s"><span data-l="es">Grupo grande, retos y yo-nunca</span></span></button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" data-q="2" style="--mc:var(--spark-pareja)"><span class="t"><i></i><span data-l="es">Pareja</span></span><span class="s"><span data-l="es">Cita, sobremesa o toda la vida</span></span></button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" data-q="1" style="--mc:var(--spark-amigos)"><span class="t"><i></i><span data-l="es">Amigos</span></span><span class="s"><span data-l="es">La previa y las confesiones</span></span></button>
-            <button type="button" class="mode" role="radio" aria-checked="false" data-mode="3" data-q="1" style="--mc:var(--spark-familia)"><span class="t"><i></i><span data-l="es">Familia</span></span><span class="s"><span data-l="es">Historias que nadie ha contado</span></span></button>
-          </div>
-          <div class="qwrap" id="sp-wrap">
-            <div class="qback b2" aria-hidden="true"></div>
-            <div class="qback b1" aria-hidden="true"></div>
-            <article class="qcard" id="sp-card" tabindex="0" aria-label="Carta-pregunta. Desliza o usa las flechas para pasar a la siguiente." data-al-es="Carta-pregunta. Desliza o usa las flechas para pasar a la siguiente." data-al-en="Question card. Swipe or use the arrow keys for the next one.">
-              <div class="qhead">
-                <span class="qcat" id="sp-cat"><span data-l="es">Fiesta · Pregunta</span></span>
-                <span class="timer" id="sp-timer" aria-label="Un minuto por pregunta" data-al-es="Un minuto por pregunta" data-al-en="One minute per question"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" stroke="rgba(111,168,255,.25)" stroke-width="3" fill="none"/><circle class="ring" id="sp-ring" cx="22" cy="22" r="18" stroke="#6FA8FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="0" transform="rotate(-90 22 22)"/></svg><span class="t" id="sp-time">1:00</span></span>
-              </div>
-              <div class="qmid"><span class="qico" id="sp-ico" aria-hidden="true"></span><div class="qtext" id="sp-q"><span data-l="es">¿Quién canta más fuerte la letra que peor se sabe?</span></div></div>
-              <div class="qfoot">
-                <div class="lvls" role="radiogroup" aria-label="Nivel" id="sp-lvls" data-al-es="Nivel" data-al-en="Level">
-                  <button type="button" class="lvl" role="radio" aria-checked="true" data-lvl="0"><span data-l="es">Suave</span></button>
-                  <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="1"><span data-l="es">Media</span></button>
-                  <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="2"><span data-l="es">Intensa</span></button>
-                </div>
-                <span class="heat" id="sp-heat" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
-              </div>
-              <div class="qpass" id="sp-pass" aria-hidden="true" data-nodrag><span class="big"><span data-l="es">Pasa el teléfono</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="sm"><span data-l="es">1:00 · siguiente pregunta</span></span></div>
-            </article>
-            <span class="hint-ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v1"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
-          </div>
-          <div class="qhint" aria-hidden="true"><span><span data-l="es">Desliza la carta o toca Jugar para la siguiente pregunta.</span></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
-          <div class="qacts">
-            <button type="button" class="qbtn p" id="sp-play"><span data-l="es">Jugar</span></button>
-            <button type="button" class="qbtn s" id="sp-surprise"><span data-l="es">Sorpréndeme</span></button>
-          </div>
-          <div class="pay"><span data-l="es">Todas las preguntas, para siempre</span></div>
-        </div>
-      </div>
-    </div>
     <div class="room-copy">
       <div class="ramp" aria-hidden="true"><span style="background:var(--spark-0)"></span><span style="background:var(--spark-1)"></span><span style="background:var(--spark-2)"></span><span style="background:var(--spark-3)"></span><span style="background:var(--spark-4)"></span><span style="background:var(--spark-5)"></span></div>
       <div class="room-label rv"><span data-l="es">App 02 · Encender</span></div>
       <div class="wm room-wm rv-1"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Spark</i></div>
       <h2 class="display room-h2 rv-2"><span class="sr-only">4U Spark. </span><span data-l="es">La pregunta que cambia la noche.</span></h2>
+      <div class="room-demo">
+        <div class="win-wrap rv-win" data-tilt>
+          <div class="win-badge l" aria-hidden="true" style="--wbg:var(--spark-bg);--hue-rgb:47,130,240;--float-t:8s;--float-d:.8s"><svg class="sym-spark" width="62" height="62" viewBox="0 0 96 96" fill="none"><rect x="26" y="28" width="44" height="56" rx="12" fill="url(#gEm)" stroke="#2F82F0" stroke-width="1.75"/><g class="embers"><path d="M48 6l3.2 8.4L48 19l-3.2-4.6z" fill="url(#gSh)"/><path d="M35 14l2.6 6.6L35 24l-2.6-3.4z" fill="url(#gSh)" opacity=".85"/><path d="M61 12l2.8 7L61 23l-2.8-4z" fill="url(#gSh)" opacity=".85"/></g></svg></div>
+          <div class="win win-spark" id="win-spark">
+            <div class="sb" aria-hidden="true" data-nosnippet><span>21:07</span><span class="bat" style="--b:5px"></span></div>
+            <div class="apph"><div class="wm"><span class="a" style="color:var(--spark)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Spark</i></div><div class="tag"><span data-l="es">Enciendan la conversación.</span></div></div>
+            <div class="wlabel"><span data-l="es">¿Con quién juegan?</span></div>
+            <div class="modes grid" role="radiogroup" aria-label="Modo" id="sp-modes" data-al-es="Modo" data-al-en="Mode">
+              <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" data-q="0" style="--mc:var(--spark-3)"><span class="t"><i></i><span data-l="es">Fiesta</span></span><span class="s"><span data-l="es">Grupo grande, retos y yo-nunca</span></span></button>
+              <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" data-q="2" style="--mc:var(--spark-pareja)"><span class="t"><i></i><span data-l="es">Pareja</span></span><span class="s"><span data-l="es">Cita, sobremesa o toda la vida</span></span></button>
+              <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" data-q="1" style="--mc:var(--spark-amigos)"><span class="t"><i></i><span data-l="es">Amigos</span></span><span class="s"><span data-l="es">La previa y las confesiones</span></span></button>
+              <button type="button" class="mode" role="radio" aria-checked="false" data-mode="3" data-q="1" style="--mc:var(--spark-familia)"><span class="t"><i></i><span data-l="es">Familia</span></span><span class="s"><span data-l="es">Historias que nadie ha contado</span></span></button>
+            </div>
+            <div class="qwrap" id="sp-wrap">
+              <div class="qback b2" aria-hidden="true"></div>
+              <div class="qback b1" aria-hidden="true"></div>
+              <article class="qcard" id="sp-card" tabindex="0" aria-describedby="sp-cat sp-q" aria-label="Carta-pregunta. Desliza o usa las flechas para pasar a la siguiente." data-al-es="Carta-pregunta. Desliza o usa las flechas para pasar a la siguiente." data-al-en="Question card. Swipe or use the arrow keys for the next one.">
+                <div class="qhead">
+                  <span class="qcat" id="sp-cat"><span data-l="es">Fiesta · Pregunta</span></span>
+                  <span class="timer" id="sp-timer" role="timer" aria-label="Un minuto por pregunta" data-al-es="Un minuto por pregunta" data-al-en="One minute per question"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" stroke="rgba(111,168,255,.25)" stroke-width="3" fill="none"/><circle class="ring" id="sp-ring" cx="22" cy="22" r="18" stroke="#6FA8FF" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="113" stroke-dashoffset="0" transform="rotate(-90 22 22)"/></svg><span class="t" id="sp-time">1:00</span></span>
+                </div>
+                <div class="qmid"><span class="qico" id="sp-ico" aria-hidden="true"></span><div class="qtext" id="sp-q"><span data-l="es">¿Quién canta más fuerte la letra que peor se sabe?</span></div></div>
+                <div class="qfoot">
+                  <div class="lvls" role="radiogroup" aria-label="Nivel" id="sp-lvls" data-al-es="Nivel" data-al-en="Level">
+                    <button type="button" class="lvl" role="radio" aria-checked="true" data-lvl="0"><span data-l="es">Suave</span></button>
+                    <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="1"><span data-l="es">Media</span></button>
+                    <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="2"><span data-l="es">Intensa</span></button>
+                  </div>
+                  <span class="heat" id="sp-heat" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+                </div>
+                <div class="qpass" id="sp-pass" aria-hidden="true" data-nodrag><span class="big"><span data-l="es">Pasa el teléfono</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><span class="sm"><span data-l="es">1:00 · siguiente pregunta</span></span></div>
+              </article>
+              <span class="hint-ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v1"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></svg></span>
+            </div>
+            <div class="qhint" aria-hidden="true"><span><span data-l="es">Desliza la carta o toca Jugar para la siguiente pregunta.</span></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+            <div class="qacts">
+              <button type="button" class="qbtn p" id="sp-play"><span data-l="es">Jugar</span></button>
+              <button type="button" class="qbtn s" id="sp-surprise"><span data-l="es">Sorpréndeme</span></button>
+            </div>
+            <p class="sr-only" id="sp-live" role="status"></p>
+            <div class="pay"><span data-l="es">Todas las preguntas, para siempre</span></div>
+          </div>
+        </div>
+      </div>
       <p class="lead room-p rv-3"><span data-l="es">Un juego de preguntas en cartas para conocer a alguien de verdad — en una fiesta, una cita, la sobremesa familiar o en pareja. Se abre y se juega en 5 segundos, sin cuenta; el teléfono va al centro de la mesa o pasa de mano en mano.</span></p>
       <div class="traits">
         <div class="trait rv"><span class="l">A</span><div><b><span data-l="es">Escalada emocional</span></b><span class="d"><span data-l="es">Miles de preguntas por categoría, en niveles Suave → Media → Intensa — el principio de las 36 preguntas de Aron.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="es">Un minuto por pregunta</span></b><span class="d"><span data-l="es">El temporizador existe porque la app gana cuando sueltan el teléfono. Si suena a examen, está mal.</span></span></div></div>
         <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="es">Las noches quedan</span></b><span class="d"><span data-l="es">Yo Nunca, Verdad o Reto, y cada noche guardada como un hilo. También en web, además de iOS y Android.</span></span></div></div>
       </div>
-      <div class="stores rv-3" aria-label="Descargar">
+      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
         <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="es">Descargar en</span></small><b>App Store</b></span></a>
         <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="es">Disponible en</span></small><b>Google Play</b></span></a>
         <a class="store" href="#" role="button" aria-disabled="true" data-store="web" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span class="st"><small><span data-l="es">Jugar en</span></small><b>Web</b></span></a>
@@ -1049,68 +1092,68 @@ svg{display:block}
     <div class="room-copy">
       <div class="ramp" aria-hidden="true"><span style="background:var(--orbit-0)"></span><span style="background:var(--orbit-1)"></span><span style="background:var(--orbit-2)"></span><span style="background:var(--orbit-3)"></span><span style="background:var(--orbit-4)"></span><span style="background:var(--orbit-5)"></span></div>
       <div class="room-label rv"><span data-l="es">App 03 · Acompañar</span></div>
-      <div class="wm room-wm rv-1"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i><span class="sr-only">Orbit</span><span aria-hidden="true" style="display:inline-flex;align-items:center"><svg class="o"><use href="#ic-o"/></svg>rbit</span></i></div>
+      <div class="wm room-wm rv-1"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i><span class="sr-only">Orbit</span><span class="rbit" aria-hidden="true" style="display:inline-flex;align-items:center"><svg class="o"><use href="#ic-o"/></svg></span></i></div>
       <h2 class="display room-h2 rv-2"><span class="sr-only">4U Orbit. </span><span data-l="es">Aprende a acompañarla.</span></h2>
+      <div class="room-demo">
+        <div class="win-wrap rv-win" data-tilt>
+          <div class="win-badge r" aria-hidden="true" style="--wbg:var(--orbit-bg);--hue-rgb:168,127,219;--float-t:7.5s;--float-d:.4s"><svg width="62" height="62"><use href="#sym-orbit"/></svg></div>
+          <div class="win win-orbit" id="win-orbit">
+            <div class="role" id="ob-role">
+              <p class="role-t"><span data-l="es">¿Quién eres en la órbita?</span></p>
+              <div class="btns">
+                <button type="button" class="rbtn p" data-role="acompanar"><span data-l="es">Quiero acompañar a mi pareja</span></button>
+                <button type="button" class="rbtn s" data-role="ciclo"><span data-l="es">Quiero registrar mi ciclo</span></button>
+              </div>
+              <div class="pill-note"><span data-l="es">Elige un rol para entrar a la demo</span></div>
+            </div>
+            <div class="win-body" id="ob-body" inert>
+            <div class="sb" aria-hidden="true" data-nosnippet><span>07:58</span><span class="bat" style="--b:3px"></span></div>
+            <div class="apph"><div class="wm"><span class="a" style="color:var(--orbit)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i><span class="sr-only">Orbit</span><span class="rbit" aria-hidden="true" style="display:inline-flex;align-items:center"><svg class="o"><use href="#ic-o"/></svg></span></i></div><div class="tag"><span data-l="es">Sincronízate con ella.</span></div></div>
+            <div class="ocard">
+              <span class="ring" id="ob-ring" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="28" aria-valuenow="8" aria-valuetext="Día 8 · Folicular" aria-label="Día del ciclo. Arrastra el punto o usa las flechas." data-al-es="Día del ciclo. Arrastra el punto o usa las flechas." data-al-en="Cycle day. Drag the dot or use the arrow keys.">
+                <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
+                  <circle cx="56" cy="56" r="46" stroke="rgba(226,210,247,.14)" stroke-width="7" fill="none"/>
+                  <circle class="arc" data-ph="m" cx="56" cy="56" r="46" stroke="var(--ph-m)" stroke-dasharray="51.6 289" stroke-dashoffset="0" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 10% entry 30%"/>
+                  <circle class="arc" data-ph="f" cx="56" cy="56" r="46" stroke="var(--ph-f)" stroke-dasharray="72.3 289" stroke-dashoffset="-51.6" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 16% entry 36%"/>
+                  <circle class="arc" data-ph="o" cx="56" cy="56" r="46" stroke="var(--ph-o)" stroke-dasharray="41.3 289" stroke-dashoffset="-123.9" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 22% entry 42%"/>
+                  <circle class="arc" data-ph="l" cx="56" cy="56" r="46" stroke="var(--ph-l)" stroke-dasharray="123.9 289" stroke-dashoffset="-165.2" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 28% entry 48%"/>
+                  <g class="today" id="ob-today"><circle cx="56" cy="10" r="22" fill="transparent"/><rect x="49.5" y="3.5" width="13" height="13" rx="4.5" fill="#A87FDB" stroke="#E2D2F7" stroke-width="1.2"/></g>
+                </svg>
+                <span class="ring-c"><span class="lbl"><span data-l="es">Día</span></span><span class="day"><span id="ob-day">08</span></span><span class="ph" id="ob-ph" aria-live="polite"></span></span>
+              </span>
+              <div class="oinfo">
+                <div class="phn" id="ob-phn"><span data-l="es">Folicular</span></div>
+                <div class="ttl" id="ob-ttl"><span data-l="es">DÍA 08 · Folicular</span></div>
+                <div class="nx" id="ob-nx"><span data-l="es">Periodo en ~20 días</span></div>
+                <button type="button" class="ob-hoy" id="ob-hoy" hidden><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span data-l="es">Hoy</span></button>
+              </div>
+            </div>
+            <div class="ob-note" id="ob-note" hidden><span data-l="es">Estás viendo la vista de quien acompaña. Quien registra su ciclo decide qué se comparte, campo por campo.</span></div>
+            <div class="action"><div class="al"><span data-l="es">Acción de hoy</span></div><div class="at"><span data-l="es">Hoy: ofrece un plan tranquilo y ten a mano lo que la alivia.</span></div></div>
+            <div class="row" style="margin-top:12px"><div class="lft"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#A87FDB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><div class="rt" id="ob-tgl-l"><span data-l="es">Qué ve tu pareja</span></div><div class="rs"><span data-l="es">Campo por campo · revocable al instante</span></div></div></div>
+              <button type="button" class="tgl" id="ob-tgl" role="switch" aria-checked="true" aria-labelledby="ob-tgl-l"><span class="tl"><span data-l="es" data-on="COMPARTIDO" data-off="PRIVADO">COMPARTIDO</span><span data-l="en" data-on="SHARED" data-off="PRIVATE">SHARED</span></span><span class="tk"><i></i></span></button>
+            </div>
+            <div class="disc"><span data-l="es">Cada persona vive su ciclo distinto. Estas son ideas para acompañar, no reglas — pregúntale cómo se siente hoy.</span></div>
+            <div class="pay" style="margin-top:12px"><span data-l="es">Desbloquear para los dos</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
       <p class="lead room-p rv-3"><span data-l="es">Para parejas: ayuda a quien acompaña a entender y anticipar el ciclo menstrual de su pareja para actuar con empatía — qué plan proponer, cuándo cuidar, cuándo dar espacio. No es una app médica ni un diario clínico frío: es empatía operativa, con base científica.</span></p>
       <div class="traits">
         <div class="trait rv"><span class="l">A</span><div><b><span data-l="es">Ella manda</span></b><span class="d"><span data-l="es">Quien registra su ciclo es dueña absoluta de sus datos: decide qué comparte campo por campo, revocable al instante. La privacidad nunca es premium.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="es">Honestidad primero</span></b><span class="d"><span data-l="es">Modo simétrico honesto para quien acompaña: jamás finge un periodo masculino. Y nunca afirma ella se sentirá X — pregúntale cómo se siente hoy.</span></span></div></div>
         <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="es">Para los dos</span></b><span class="d"><span data-l="es">Un solo Lifetime lo desbloquea para ambos — Desbloquear para los dos: un regalo para la relación.</span></span></div></div>
       </div>
-      <div class="stores rv-3" aria-label="Descargar">
+      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
         <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="orbit"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="es">Descargar en</span></small><b>App Store</b></span></a>
         <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="orbit"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="es">Disponible en</span></small><b>Google Play</b></span></a>
         <span class="store-note"><span data-l="es">Muy pronto en las tiendas</span></span>
       </div>
     </div>
-    <div class="room-demo">
-      <div class="win-wrap rv-win" data-tilt>
-        <div class="win-badge r" aria-hidden="true" style="--wbg:var(--orbit-bg);--hue-rgb:168,127,219;--float-t:7.5s;--float-d:.4s"><svg width="62" height="62"><use href="#sym-orbit"/></svg></div>
-        <div class="win win-orbit" id="win-orbit">
-          <div class="role" id="ob-role">
-            <p class="role-t"><span data-l="es">¿Quién eres en la órbita?</span></p>
-            <div class="btns">
-              <button type="button" class="rbtn p" data-role="acompanar"><span data-l="es">Quiero acompañar a mi pareja</span></button>
-              <button type="button" class="rbtn s" data-role="ciclo"><span data-l="es">Quiero registrar mi ciclo</span></button>
-            </div>
-            <div class="pill-note"><span data-l="es">Elige un rol para entrar a la demo</span></div>
-          </div>
-          <div class="win-body" id="ob-body" inert>
-          <div class="sb"><span>07:58</span><span class="bat" style="--b:3px"></span></div>
-          <div class="apph"><div class="wm"><span class="a" style="color:var(--orbit)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i><span class="sr-only">Orbit</span><span aria-hidden="true" style="display:inline-flex;align-items:center"><svg class="o"><use href="#ic-o"/></svg>rbit</span></i></div><div class="tag"><span data-l="es">Sincronízate con ella.</span></div></div>
-          <div class="ocard">
-            <span class="ring" id="ob-ring" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="28" aria-valuenow="8" aria-valuetext="Día 8 · Folicular" aria-label="Día del ciclo. Arrastra el punto o usa las flechas." data-al-es="Día del ciclo. Arrastra el punto o usa las flechas." data-al-en="Cycle day. Drag the dot or use the arrow keys.">
-              <svg width="112" height="112" viewBox="0 0 112 112" aria-hidden="true">
-                <circle cx="56" cy="56" r="46" stroke="rgba(226,210,247,.14)" stroke-width="7" fill="none"/>
-                <circle class="arc" data-ph="m" cx="56" cy="56" r="46" stroke="var(--ph-m)" stroke-dasharray="51.6 289" stroke-dashoffset="0" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 10% entry 30%"/>
-                <circle class="arc" data-ph="f" cx="56" cy="56" r="46" stroke="var(--ph-f)" stroke-dasharray="72.3 289" stroke-dashoffset="-51.6" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 16% entry 36%"/>
-                <circle class="arc" data-ph="o" cx="56" cy="56" r="46" stroke="var(--ph-o)" stroke-dasharray="41.3 289" stroke-dashoffset="-123.9" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 22% entry 42%"/>
-                <circle class="arc" data-ph="l" cx="56" cy="56" r="46" stroke="var(--ph-l)" stroke-dasharray="123.9 289" stroke-dashoffset="-165.2" transform="rotate(-90 56 56)" style="animation:fyFade 1ms linear both;animation-timeline:view();animation-range:entry 28% entry 48%"/>
-                <g class="today" id="ob-today"><circle cx="56" cy="10" r="22" fill="transparent"/><rect x="49.5" y="3.5" width="13" height="13" rx="4.5" fill="#A87FDB" stroke="#E2D2F7" stroke-width="1.2"/></g>
-              </svg>
-              <span class="ring-c"><span class="lbl"><span data-l="es">Día</span></span><span class="day"><span id="ob-day">08</span></span><span class="ph" id="ob-ph" aria-live="polite"></span></span>
-            </span>
-            <div class="oinfo">
-              <div class="phn" id="ob-phn"><span data-l="es">Folicular</span></div>
-              <div class="ttl" id="ob-ttl"><span data-l="es">DÍA 08 · Folicular</span></div>
-              <div class="nx" id="ob-nx"><span data-l="es">Periodo en ~20 días</span></div>
-              <button type="button" class="ob-hoy" id="ob-hoy" hidden><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg><span data-l="es">Hoy</span></button>
-            </div>
-          </div>
-          <div class="ob-note" id="ob-note" hidden><span data-l="es">Estás viendo la vista de quien acompaña. Quien registra su ciclo decide qué se comparte, campo por campo.</span></div>
-          <div class="action"><div class="al"><span data-l="es">Acción de hoy</span></div><div class="at"><span data-l="es">Hoy: ofrece un plan tranquilo y ten a mano lo que la alivia.</span></div></div>
-          <div class="row" style="margin-top:12px"><div class="lft"><span class="ic"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#A87FDB" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span><div><div class="rt"><span data-l="es">Qué ve tu pareja</span></div><div class="rs"><span data-l="es">Campo por campo · revocable al instante</span></div></div></div>
-            <button type="button" class="tgl" id="ob-tgl" role="switch" aria-checked="true" aria-label="Compartido"><span class="tl"><span data-l="es" data-on="COMPARTIDO" data-off="PRIVADO">COMPARTIDO</span><span data-l="en" data-on="SHARED" data-off="PRIVATE">SHARED</span></span><span class="tk"><i></i></span></button>
-          </div>
-          <div class="disc"><span data-l="es">Cada persona vive su ciclo distinto. Estas son ideas para acompañar, no reglas — pregúntale cómo se siente hoy.</span></div>
-          <div class="pay" style="margin-top:12px"><span data-l="es">Desbloquear para los dos</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
-<section id="proximamente" class="room room-gold" data-hue="var(--gold-ink2)" data-nav="gold" data-teaser>
+<section id="proximamente" data-nosnippet class="room room-gold" data-hue="var(--gold-ink2)" data-nav="gold" data-teaser>
   <div class="room-glow" aria-hidden="true"></div>
   <div class="shimmer" aria-hidden="true"></div>
   <div class="gold-in">
@@ -1119,12 +1162,12 @@ svg{display:block}
       <span class="pine-halo" aria-hidden="true"></span>
       <span class="pine-sq is-idle" id="fy-pinesq"><span class="tease" aria-hidden="true"><svg width="94" height="94"><use href="#sym-pine"/></svg></span></span>
     </div>
-    <div class="wm gold-wm rv"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><span class="blur" aria-hidden="true">Xxxx</span></div>
+    <div class="wm gold-wm rv"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></div>
     <h2 class="display gold-h2 rv-1"><span data-l="es">La cuarta luz de la casa ya se está encendiendo.</span></h2>
     <p class="lead gold-p rv-2"><span data-l="es">Icono y color a la vista. Lo demás, todavía no.</span></p>
     <div class="gold-win rv-win">
       <div class="win win-gold no-tilt" aria-hidden="true">
-        <div class="sb"><span>23:12</span><span>—</span></div>
+        <div class="sb" aria-hidden="true" data-nosnippet><span>23:12</span><span>—</span></div>
         <div class="apph"><div class="wm" style="color:var(--gold-3)">4U ————</div><div class="tag">——— ————</div></div>
         <div class="gcard"><div class="g1">— · —— · ——</div><div class="g2">—— ——— ————</div><div class="g3"><span>———</span><span>———</span><span class="p">———</span></div></div>
         <div class="row" style="text-align:left;font-size:12px;color:var(--mut)">———— ——— ————— ———</div>
@@ -1146,7 +1189,7 @@ svg{display:block}
     <article class="pr rv"><span class="n">03</span><div><h3><span data-l="es">Sin trucos.</span></h3><p><span data-l="es">Sin rachas punitivas, sin vuelve mañana, sin números inventados, sin celebraciones que manipulen. Los teasers de Sync son siempre reales; Orbit nunca afirma ella se sentirá X.</span></p></div></article>
     <article class="pr rv"><span class="n">04</span><div><h3><span data-l="es">Hecho para soltar el teléfono.</span></h3><p><span data-l="es">Spark pone un minuto por pregunta porque la app gana cuando sueltan el teléfono. Sync convierte cada match en un plan con fecha y en una entrada del diario Nuestra historia. Orbit convierte una fase en una acción de hoy.</span></p></div></article>
     <article class="pr rv"><span class="n">05</span><div><h3><span data-l="es">Sugerente, jamás explícito.</span></h3><p><span data-l="es">Todo lo íntimo se escribe para poder leerse en voz alta en un bar. Cero anatomía, cero vulgaridad, cero cursilería.</span></p></div></article>
-    <article class="pr rv"><span class="n">06</span><div><h3><span data-l="es">Una casa de diseño.</span></h3><p><span data-l="es">Las cuatro comparten geometría — suavizado, nunca redondo —, tema oscuro por defecto y un solo matiz por app, con el verde reservado a estado. Bilingües ES/EN; lanzamiento en Irlanda y México.</span></p></div></article>
+    <article class="pr rv"><span class="n">06</span><div><h3><span data-l="es">Una casa de diseño.</span></h3><p><span data-l="es">Las cuatro comparten geometría — suavizado, nunca redondo —, tema oscuro por defecto y un solo matiz por app, con el verde reservado a estado. Bilingües ES/EN, para todo el mundo.</span></p></div></article>
   </div>
 </section>
 
@@ -1184,9 +1227,9 @@ svg{display:block}
     </div>
     <div class="hroom r-gold" data-i="3" data-teaser>
       <span class="h-glow" aria-hidden="true"></span>
-      <button type="button" class="h-top" aria-expanded="false" aria-controls="h-b-gold"><span class="h-ic"><span class="tease" aria-hidden="true"><svg width="64" height="64" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="h-name"><span class="wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true">Xxxx</span><span class="sr-only"><span data-l="es">, próximamente</span></span></span><span class="h-verb"><span data-l="es">Próximamente</span></span></span></button>
-      <div class="h-body" id="h-b-gold">
-        <p class="h-frase"><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
+      <button type="button" class="h-top" aria-expanded="false" aria-controls="h-b-gold"><span class="h-ic"><span class="tease" aria-hidden="true"><svg width="64" height="64" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="h-name"><span class="wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="h-verb"><span data-l="es">Próximamente</span></span></span></button>
+      <div class="h-body" id="h-b-gold" data-nosnippet>
+        <p class="h-frase" aria-hidden="true" data-nosnippet><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
         <p class="h-sub"><span data-l="es">La cuarta luz de la casa ya se está encendiendo.</span></p>
         <div class="h-foot"><div class="h-av"><span data-l="es">Muy pronto</span></div><a class="h-go" href="#proximamente" data-teaser><span data-l="es">Asomarse</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
@@ -1194,6 +1237,23 @@ svg{display:block}
     <span class="h-core" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><use href="#sym-4u-lights"/></svg></span>
   </div>
   <p class="casa-out rv-2"><span data-l="es">Las tres primeras luces llegan muy pronto a App Store y Google Play; Spark también se juega en la web.</span></p>
+</section>
+
+<section id="faq" class="faq" data-hue="var(--mut)" data-nav="">
+  <div class="faq-side">
+    <div class="kicker rv"><span data-l="es">Preguntas frecuentes</span></div>
+    <h2 class="display rv-1"><span data-l="es">Preguntas, sin letra chica.</span></h2>
+  </div>
+  <div class="faq-list">
+      <details class="qa" name="faq"><summary><span data-l="es">¿Cuánto cuestan?</span></summary><p><span data-l="es">Pago único, sin suscripción: se paga una vez y nada de lo que hace al producto lo que es queda detrás del pago. Ver un match, leerlo y hablarlo en Sync es gratis siempre, y en Orbit un solo Lifetime lo desbloquea para ambos.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Sync es una app de citas?</span></summary><p><span data-l="es">No. Es un espacio seguro de coincidencias para parejas, amigos y familia: cada quien desliza en privado cartas de deseo y solo se revelan los sí mutuos. Nadie ve tus swipes.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Hay contenido para adultos?</span></summary><p><span data-l="es">Lo íntimo es solo para mayores de 18 y se escribe para poder leerse en voz alta en un bar: sugerente, jamás explícito. Cero anatomía, cero vulgaridad.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Necesito una cuenta para jugar Spark?</span></summary><p><span data-l="es">No. Se abre y se juega en 5 segundos, sin cuenta; el teléfono va al centro de la mesa o pasa de mano en mano.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Quién decide qué se comparte en Orbit?</span></summary><p><span data-l="es">Quien registra su ciclo. Es dueña absoluta de sus datos: decide qué comparte, campo por campo, revocable al instante. La privacidad nunca es premium.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Orbit es una app médica?</span></summary><p><span data-l="es">No. Es empatía operativa, con base científica: ayuda a quien acompaña a entender y anticipar el ciclo. Lo que muestra es una estimación, no un diagnóstico ni un método anticonceptivo.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Cuándo puedo descargarlas?</span></summary><p><span data-l="es">Muy pronto en las tiendas. Todas llegan bilingües, en español e inglés.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="es">¿Dónde están la privacidad y la ayuda?</span></summary><p><span data-l="es">Cada app tiene su privacidad, términos, ayuda y borrado de cuenta en <a href="/legal/">Legal y soporte</a>. También puedes escribir a <a href="mailto:soporte@fouryou.io">soporte@fouryou.io</a>.</span></p></details>
+  </div>
 </section>
 </main>
 
@@ -1207,9 +1267,9 @@ svg{display:block}
     <div class="foot-cols">
       <div class="foot-col">
         <div class="h">Apps</div>
-        <a href="#sync" data-h="sync"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Sync</a>
-        <a href="#spark" data-h="spark"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Spark</a>
-        <a href="#orbit" data-h="orbit"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</a>
+        <a href="/4usync/" data-h="sync"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Sync</a>
+        <a href="/4uspark/" data-h="spark"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Spark</a>
+        <a href="/4uorbit/" data-h="orbit"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</a>
         <a href="#proximamente" data-h="gold" data-teaser><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span data-l="es">próximamente</span></a>
       </div>
       <div class="foot-col">
@@ -1220,7 +1280,8 @@ svg{display:block}
       </div>
       <div class="foot-col">
         <div class="h"><span data-l="es">Estudio</span></div>
-        <a href="https://fouryou.io/">fouryou.io</a>
+        <a href="mailto:soporte@fouryou.io">soporte@fouryou.io</a>
+        <a href="/legal/"><span data-l="es">Legal y soporte</span></a>
         <div class="m"><span data-l="es">Irlanda · México</span></div>
       </div>
     </div>
@@ -1260,7 +1321,7 @@ svg{display:block}
   function paintTheme(t) {
     root.setAttribute('data-theme', t);
     themeBtn.setAttribute('aria-pressed', String(t === 'light'));
-    themeBtn.setAttribute('aria-label', t === 'light' ? (isEn() ? 'Switch to dark theme' : 'Cambiar a tema oscuro') : (isEn() ? 'Switch to light theme' : 'Cambiar a tema claro'));
+    themeBtn.setAttribute('aria-label', isEn() ? 'Light theme' : 'Tema claro');
     $$('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', t === 'light' ? '#F5F6F8' : '#07080B'); });
   }
   paintTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
@@ -1281,7 +1342,6 @@ svg{display:block}
     $$('[data-al-es]').forEach(function (el) { el.setAttribute('aria-label', el.getAttribute(l === 'en' ? 'data-al-en' : 'data-al-es')); });
     $$('[data-lb]').forEach(function (b) { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(b.getAttribute('data-lb') === l)); });
     paintTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
-    var tg = $('#ob-tgl'); if (tg) tg.setAttribute('aria-label', tg.getAttribute('aria-checked') === 'true' ? (l === 'en' ? 'Shared' : 'Compartido') : (l === 'en' ? 'Private' : 'Privado'));
     try { document.dispatchEvent(new CustomEvent('fy:lang', { detail: l })); } catch (e) {}
   }
   paintLang(root.getAttribute('data-lang') === 'en' ? 'en' : 'es');
@@ -1338,18 +1398,18 @@ svg{display:block}
     }
     function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(paint); } }
     function remeasure() { measure(); paint(); }
-    remeasure();
+    requestAnimationFrame(remeasure);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', remeasure);
-    window.addEventListener('load', function () { remeasure(); setTimeout(remeasure, 1600); });
-    if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
+    window.addEventListener('load', function () { requestAnimationFrame(remeasure); setTimeout(function () { requestAnimationFrame(remeasure); }, 1600); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { requestAnimationFrame(remeasure); });
   })();
 
   
   (function () {
     var st = $('#fy-stage'); if (!st) return;
     var tabs = $$('.sp-tab', st), panels = $$('.sp-panel', st), pauseBtn = $('#fy-pause');
-    var ROT = 4500, cur = 0, iv = null, resumeTO = null, inView = false, held = false, still = RM;
+    var ROT = COARSE ? 7000 : 4500, cur = 0, iv = null, resumeTO = null, inView = false, held = false, still = RM;
     st.style.setProperty('--rot', ROT + 'ms');
     if (still) st.classList.add('is-still');
     function show(i, user) {
@@ -1357,7 +1417,7 @@ svg{display:block}
       if (i !== cur) { st.classList.remove('is-turn'); void st.offsetWidth; st.classList.add('is-turn'); }
       cur = i; st.setAttribute('data-on', String(i));
       tabs.forEach(function (t, k) { var on = k === i; t.classList.toggle('is-on', on); t.setAttribute('aria-selected', String(on)); t.setAttribute('tabindex', on ? '0' : '-1'); });
-      panels.forEach(function (p, k) { p.classList.toggle('is-on', k === i); });
+      panels.forEach(function (p, k) { var on = k === i; p.classList.toggle('is-on', on); p.inert = !on; });
       if (user) {
         st.classList.add('is-manual'); stop();
         if (resumeTO) clearTimeout(resumeTO);
@@ -1371,7 +1431,8 @@ svg{display:block}
       iv = setInterval(function () { show(cur + 1, false); }, ROT);
     }
     function stop() { if (iv) { clearInterval(iv); iv = null; } }
-    function hold(on) { held = on; st.classList.toggle('is-paused', on); if (on) stop(); else start(); }
+    var hov = false, foc = false;
+    function hold() { held = hov || foc; st.classList.toggle('is-paused', held); if (held) stop(); else start(); }
     tabs.forEach(function (t, i) {
       t.addEventListener('click', function () { show(i, true); });
       t.addEventListener('keydown', function (e) {
@@ -1389,9 +1450,9 @@ svg{display:block}
       pauseBtn.setAttribute('data-al-en', still ? 'Resume rotation' : 'Pause rotation');
       pauseBtn.setAttribute('aria-label', pauseBtn.getAttribute(en ? 'data-al-en' : 'data-al-es'));
     });
-    if (FINE) { st.addEventListener('pointerenter', function () { hold(true); }); st.addEventListener('pointerleave', function () { hold(false); }); }
-    st.addEventListener('focusin', function () { hold(true); });
-    st.addEventListener('focusout', function (e) { if (!st.contains(e.relatedTarget)) hold(false); });
+    if (FINE) { st.addEventListener('pointerenter', function () { hov = true; hold(); }); st.addEventListener('pointerleave', function () { hov = false; hold(); }); }
+    st.addEventListener('focusin', function () { foc = true; hold(); });
+    st.addEventListener('focusout', function (e) { if (!st.contains(e.relatedTarget)) { foc = false; hold(); } });
     
     var body = $('.stage-body', st), sx = 0, sy = 0, tracking = false;
     body.addEventListener('pointerdown', function (e) { if (e.pointerType === 'mouse') return; tracking = true; sx = e.clientX; sy = e.clientY; });
@@ -1442,6 +1503,23 @@ svg{display:block}
   
   var toTop = $('#fy-top');
   if (toTop) toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: RM ? 'auto' : 'smooth' }); });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var id = a.getAttribute('href').slice(1), t = id && document.getElementById(id); if (!t) return;
+    e.preventDefault();
+    t.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' });
+    if (location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+    if (!t.hasAttribute('tabindex')) t.setAttribute('tabindex', '-1');
+    t.focus({ preventScroll: true });
+  });
+  
+  if ('IntersectionObserver' in window && window.CSS && CSS.supports('animation-timeline: view()')) {
+    var doneIO = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.intersectionRatio >= 0.6) { en.target.style.animation = 'none'; doneIO.unobserve(en.target); } });
+    }, { threshold: [0.6] });
+    $$('.rv,.rv-1,.rv-2,.rv-3,.rv-4,.rv-win,.rv-pop,.ramp span').forEach(function (el) { doneIO.observe(el); });
+  }
 
   
   function makeSwipeable(el, opts) {
@@ -1482,12 +1560,24 @@ svg{display:block}
   }
 
   
+  var SVGNS = 'http://www.w3.org/2000/svg';
+  function useIcon(host, id) {
+    if (!host) return;
+    var u = host.querySelector('use');
+    if (!u) {
+      var sv = document.createElementNS(SVGNS, 'svg');
+      [['width', '30'], ['height', '30'], ['viewBox', '0 0 24 24'], ['fill', 'none'], ['stroke', 'currentColor'], ['stroke-width', '1.75'], ['stroke-linecap', 'round'], ['stroke-linejoin', 'round']].forEach(function (a) { sv.setAttribute(a[0], a[1]); });
+      u = document.createElementNS(SVGNS, 'use'); sv.appendChild(u); host.appendChild(sv);
+    }
+    u.setAttribute('href', '#' + id);
+  }
+
+  
   (function () {
     var deck = $('#sy-deck'); if (!deck) return;
     var toast = $('#sy-toast'), story = $('#sy-story'), count = $('#sy-count'), badge = $('#win-sync') && $('#win-sync').parentNode.querySelector('.win-badge');
     var MODES = [['Pareja', 'Couple'], ['Amigos', 'Friends'], ['Familia', 'Family']];
     
-    var ICONS = {phone: '<path d="M10.68 13.31a16 16 0 0 0 3.41 2.6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.42 19.42 0 0 1-3.33-2.67m-2.67-3.34a19.79 19.79 0 0 1-3.07-8.63A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91"/><path d="M22 2 2 22"/>', tent: '<path d="M3.5 21 14 3"/><path d="M20.5 21 10 3"/><path d="M15.5 21 12 15l-3.5 6"/><path d="M2 21h20"/>', chef: '<path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z"/><path d="M6 17h12"/>', plane: '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>', game: '<path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"/>', wine: '<path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/>', sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>', pot: '<path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/>', image: '<rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/>'};
     var CARDS = [
       [['Cita sin teléfonos', 'A date, no phones', 'phone'], ['Escapada de fin de semana', 'A weekend getaway', 'tent'], ['Cocinar juntos, sin receta', 'Cook together, no recipe', 'chef']],
       [['El viaje que siempre posponemos', 'The trip we keep postponing', 'plane'], ['Noche de juegos en casa', 'Game night at home', 'game'], ['Cena de reencuentro', 'A reunion dinner', 'wine']],
@@ -1504,9 +1594,10 @@ svg{display:block}
       if (NARROW.matches) setText($('.dlbl', card), 'Carta de deseo', 'Desire card');
       else setText($('.dlbl', card), m[0] + ' · Carta de deseo', m[1] + ' · Desire card');
       setText($('.dtitle', card), c[0], c[1]);
-      var ic = $('.dico', card); if (ic) ic.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' + (ICONS[c[2]] || '') + '</svg>';
+      useIcon($('.dico', card), 'di-' + c[2]);
       if (card.classList.contains('is-match')) setText($('.dsub', card), 'Solo lo que ambos marcaron se revela.', 'Only what both of you marked is revealed.');
       else setText($('.dsub', card), 'Solo se revelan los sí mutuos. Nadie ve tus swipes.', 'Only mutual yeses are revealed. Nobody sees your swipes.');
+      var chip = $('.dchip', card); if (chip) chip.setAttribute('aria-hidden', String(!card.classList.contains('is-match')));
     }
     function stamps(card, dx) {
       var y = $('.stamp.yes', card), n = $('.stamp.no', card);
@@ -1541,7 +1632,7 @@ svg{display:block}
         c.style.transition = 'none'; c.style.transform = ''; c.style.opacity = '0';
         c.classList.remove('is-match'); stamps(c, 0);
         deck.insertBefore(c, deck.firstElementChild);
-        var nt = top();
+        var nt = top(), wasDesire = state === 'desire';
         if (state === 'desire' && dir > 0) {
           state = 'match'; nt.classList.add('is-match'); 
           matches++; count.hidden = false; count.textContent = String(matches); pulseStory();
@@ -1551,6 +1642,10 @@ svg{display:block}
           state = 'desire'; nt.classList.remove('is-match'); ci[mode]++;
         }
         applyLabels(nt); syncAria();
+        var cc = CARDS[mode][ci[mode] % CARDS[mode].length], live = $('#sy-live'), en = isEn();
+        var msg = state === 'match' ? (en ? 'Mutual yes: ' + cc[1] + '.' : 'Sí mutuo: ' + cc[0] + '.')
+          : (wasDesire && dir < 0 ? (en ? 'Pass. Nobody sees your swipes. ' : 'Paso. Nadie ve tus swipes. ') : '') + (en ? 'Next card: ' + cc[1] + '.' : 'Siguiente carta: ' + cc[0] + '.');
+        if (live) { live.textContent = ''; setTimeout(function () { live.textContent = msg; }, 50); }
         void c.offsetWidth; c.style.transition = ''; c.style.opacity = '';
         busy = false;
       }, RM ? 0 : 420);
@@ -1591,19 +1686,19 @@ svg{display:block}
   (function () {
     var card = $('#sp-card'); if (!card) return;
     var QS = [
-      { ico: '<path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/>', cat: ['Fiesta · Pregunta', 'Party · Question'], es: '¿Quién canta más fuerte la letra que peor se sabe?', en: 'Who sings the loudest the lyrics they know the worst?' },
-      { ico: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>', cat: ['Rompehielos · Pregunta', 'Icebreaker · Question'], es: 'Sin editarlo antes: ¿con qué nombre exacto tienes guardada a tu mamá en el teléfono?', en: 'No editing first: what’s the exact name you have your mom saved under in your phone?' },
-      { ico: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>', cat: ['Pareja · Pregunta', 'Couple · Question'], es: '¿Qué hacen mis manos cuando me pongo nervioso?', en: 'What do my hands do when I get nervous?' }
+      { ico: 'sq-0', cat: ['Fiesta · Pregunta', 'Party · Question'], es: '¿Quién canta más fuerte la letra que peor se sabe?', en: 'Who sings the loudest the lyrics they know the worst?' },
+      { ico: 'sq-1', cat: ['Rompehielos · Pregunta', 'Icebreaker · Question'], es: 'Sin editarlo antes: ¿con qué nombre exacto tienes guardada a tu mamá en el teléfono?', en: 'No editing first: what’s the exact name you have your mom saved under in your phone?' },
+      { ico: 'sq-2', cat: ['Pareja · Pregunta', 'Couple · Question'], es: '¿Qué hacen mis manos cuando me pongo nervioso?', en: 'What do my hands do when I get nervous?' }
     ];
     var wrap = $('#sp-wrap'), cat = $('#sp-cat'), q = $('#sp-q'), ring = $('#sp-ring'), timer = $('#sp-timer'), time = $('#sp-time'), pass = $('#sp-pass'), heat = $('#sp-heat');
     var qi = 0, secs = 60, iv = null, visible = false, started = false, ended = false, busy = false, advTO = null, used = false, hintTO = null, pending = null;
     var Q2MODE = { 0: 0, 1: 2, 2: 1 }; 
-    (function(){ var ic = $('#sp-ico'); if (ic) ic.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' + QS[0].ico + '</svg>'; })();
+    useIcon($('#sp-ico'), QS[0].ico);
     function stopHint() { wrap.classList.remove('is-hinting'); if (hintTO) { clearTimeout(hintTO); hintTO = null; } }
     function startHint() { if (used || RM || !visible || wrap.classList.contains('is-hinting')) return; wrap.classList.add('is-hinting'); }
     function restHint() { stopHint(); if (!used) hintTO = setTimeout(startHint, 8000); }
     function markMode(n) { $$('#sp-modes .mode').forEach(function (x) { x.setAttribute('aria-checked', String(x.getAttribute('data-mode') === String(n))); }); }
-    function paintRing() { if (RM) ring.style.strokeDashoffset = String(113 * (1 - secs / 60)); }
+    function paintRing() { ring.style.strokeDashoffset = String(113 * (1 - secs / 60)); }
 
     function fmt(s) { return s >= 60 ? '1:00' : '0:' + (s < 10 ? '0' : '') + s; }
     function tick() {
@@ -1612,23 +1707,23 @@ svg{display:block}
       if (secs === 0) {
         clearInterval(iv); iv = null; ended = true;
         pass.classList.add('is-on'); pass.setAttribute('aria-hidden', 'false');
-        advTO = setTimeout(function () { if (visible) turnTo((qi + 1) % QS.length, -1); }, 2600);
+        var lv2 = $('#sp-live'); if (lv2 && $('#win-spark').contains(document.activeElement)) lv2.textContent = isEn() ? 'Time is up. Pass the phone.' : 'Se acabó el minuto. Pasa el teléfono.';
+        advTO = setTimeout(function () { if (visible) turnTo((qi + 1) % QS.length, -1, false, !$('#win-spark').contains(document.activeElement)); }, 2600);
       }
     }
     function startTimer() {
       if (advTO) { clearTimeout(advTO); advTO = null; }
       ended = false; secs = 60; time.textContent = fmt(secs); paintRing();
       pass.classList.remove('is-on'); pass.setAttribute('aria-hidden', 'true');
-      ring.style.animation = 'none'; void ring.getBoundingClientRect(); ring.style.animation = '';
       timer.classList.add('is-run');
       if (iv) clearInterval(iv);
       iv = setInterval(tick, 1000); started = true;
     }
     function pauseTimer() { timer.classList.remove('is-run'); if (iv) { clearInterval(iv); iv = null; } }
-    function resumeTimer() { if (ended) { turnTo((qi + 1) % QS.length, -1); return; } timer.classList.add('is-run'); if (!iv) iv = setInterval(tick, 1000); }
+    function resumeTimer() { if (ended) { turnTo((qi + 1) % QS.length, -1, false, !$('#win-spark').contains(document.activeElement)); return; } timer.classList.add('is-run'); if (!iv) iv = setInterval(tick, 1000); }
     function markUsed() { used = true; wrap.classList.add('is-used'); stopHint(); }
-    function turnTo(next, dir, keepMode) {
-      if (busy) { pending = [next, dir, keepMode]; return; } busy = true; markUsed();
+    function turnTo(next, dir, keepMode, quiet) {
+      if (busy) { pending = [next, dir, keepMode, quiet]; return; } busy = true; markUsed();
       var out = dir < 0 ? -1 : 1;
       card.classList.remove('is-drag');
       card.style.transition = RM ? 'none' : 'transform .2s ' + EASE_OUT + ', opacity .18s ease';
@@ -1637,7 +1732,9 @@ svg{display:block}
         qi = next; var d = QS[qi];
         if (keepMode !== true) { var cm = $('#sp-modes .mode[aria-checked="true"]'); var cmq = cm ? parseInt(cm.getAttribute('data-q'), 10) : -1; if (cmq !== qi) markMode(Q2MODE[qi]); }
         setText(cat, d.cat[0], d.cat[1]); setText(q, d.es, d.en);
-        var ic = $('#sp-ico'); if (ic) ic.innerHTML = '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">' + d.ico + '</svg>';
+        var lv = $('#sp-live'), lm = isEn() ? d.cat[1] + '. ' + d.en : d.cat[0] + '. ' + d.es;
+        if (lv && !quiet) { lv.textContent = ''; setTimeout(function () { lv.textContent = lm; }, 50); }
+        useIcon($('#sp-ico'), d.ico);
         card.style.transition = 'none'; card.style.transform = 'translateX(' + (-out * 84) + 'px) rotate(' + (-out * 2) + 'deg)';
         void card.offsetWidth;
         card.style.transition = RM ? 'none' : 'transform .42s ' + EASE_OUT + ', opacity .32s ease';
@@ -1645,7 +1742,7 @@ svg{display:block}
         startTimer();
         setTimeout(function () {
           card.style.transition = ''; busy = false;
-          if (pending) { var pd = pending; pending = null; if (pd[0] !== qi) turnTo(pd[0], pd[1], pd[2]); }
+          if (pending) { var pd = pending; pending = null; if (pd[0] !== qi) turnTo(pd[0], pd[1], pd[2], pd[3]); }
         }, RM ? 0 : 420);
       }, RM ? 0 : 200);
     }
@@ -1731,7 +1828,8 @@ svg{display:block}
       setTimeout(function () { ringEl.focus({ preventScroll: true }); }, RM ? 0 : 450);
     }
     
-    today.style.transition = 'none'; toAngle(dayAngle(TODAY)); void today.getBoundingClientRect(); today.style.transition = '';
+    today.style.transition = 'none'; toAngle(dayAngle(TODAY)); paintDay(TODAY);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { today.style.transition = ''; }); });
     $$('.rbtn', role).forEach(function (b) { b.addEventListener('click', enter); });
 
     
@@ -1739,7 +1837,9 @@ svg{display:block}
       var arcs = $$('.arc', ringEl);
       if (!key) { ringEl.classList.remove('is-explore'); arcs.forEach(function (a) { a.classList.remove('is-dim', 'is-hot'); }); return; }
       var d = PH[key], en = isEn();
-      ph.innerHTML = '<span>' + (en ? d[1] : d[0]) + '</span><small>' + (en ? 'DAYS ' : 'DÍAS ') + d[2] + '</small>';
+      var phName = document.createElement('span'), phDays = document.createElement('small');
+      phName.textContent = en ? d[1] : d[0]; phDays.textContent = (en ? 'DAYS ' : 'DÍAS ') + d[2];
+      ph.replaceChildren(phName, phDays);
       ringEl.classList.add('is-explore');
       arcs.forEach(function (a) { var on = a.getAttribute('data-ph') === key; a.classList.toggle('is-dim', !on); a.classList.toggle('is-hot', on); });
     }
@@ -1798,8 +1898,6 @@ svg{display:block}
       var on = tgl.getAttribute('aria-checked') !== 'true';
       tgl.setAttribute('aria-checked', String(on));
       $$('.tl [data-l]', tgl).forEach(function (s) { s.textContent = s.getAttribute(on ? 'data-on' : 'data-off'); });
-      var en = isEn();
-      tgl.setAttribute('aria-label', on ? (en ? 'Shared' : 'Compartido') : (en ? 'Private' : 'Privado'));
       win.classList.toggle('is-private', !on);
     });
   })();
