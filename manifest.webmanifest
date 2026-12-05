@@ -3,6 +3,8 @@
  "short_name": "FOURYOU",
  "start_url": "/",
  "display": "browser",
+ "lang": "es",
+ "description": "Apps para parejas, amigos y familia.",
  "background_color": "#07080B",
  "theme_color": "#07080B",
  "icons": [

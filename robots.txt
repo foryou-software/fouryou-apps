@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /fouryou-apps.html
 
 Sitemap: https://fouryou.io/sitemap.xml

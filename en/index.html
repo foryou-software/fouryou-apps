@@ -2,7 +2,7 @@
 <html lang="en" data-theme="dark" data-lang="en" data-lang-lock>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1QLovZripRd/y4+H2jhqftVBqjBFN3hCbI1o5NFMgL8=' 'sha256-Sed1s7jTLDkoEtDhRQ2fVBpIzuuAPWhcHZ0BwFy9xtk=' 'sha256-3TWuY6I7Ck8it9beqNhYQz8PKwKMCkIoZqSt+hcaCmQ='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-1QLovZripRd/y4+H2jhqftVBqjBFN3hCbI1o5NFMgL8=' 'sha256-Sed1s7jTLDkoEtDhRQ2fVBpIzuuAPWhcHZ0BwFy9xtk=' 'sha256-9JhY6fs6uuekYL0ytkj2tvFLivH7SWD1S+6m5VbJmV0='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>FOURYOU · Apps for couples, friends and family</title>
 <meta name="description" content="Apps for couples, friends and family: desire cards (4U Sync), a question game (4U Spark) and understanding your partner's cycle (4U Orbit). One-time payment.">
@@ -19,20 +19,22 @@
 <meta property="og:title" content="FOURYOU · Apps for couples, friends and family">
 <meta property="og:description" content="Four apps, one family: 4U Sync, 4U Spark and 4U Orbit. Privacy as a mechanic, one-time payment, no tricks.">
 <meta property="og:url" content="https://fouryou.io/en/">
-<meta property="og:locale" content="en_IE">
+<meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_MX">
 <meta property="og:image" content="https://fouryou.io/assets/og-en.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="FOURYOU: 4U Sync, 4U Spark and 4U Orbit">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FOURYOU · Apps for couples, friends and family">
+<meta name="twitter:description" content="Four apps, one family: 4U Sync, 4U Spark and 4U Orbit. Privacy as a mechanic, one-time payment, no tricks.">
+<meta name="twitter:image" content="https://fouryou.io/assets/og-en.png">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preload" href="/assets/fonts/InstrumentSans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/Inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 
 (function(){try{var d=document.documentElement,q=new URLSearchParams(location.search),t=q.get('theme')||localStorage.getItem('fouryou-theme'),l=q.get('lang')||localStorage.getItem('fouryou-lang');if(t==='light'||t==='dark'){d.setAttribute('data-theme',t);if(q.has('theme'))localStorage.setItem('fouryou-theme',t);}if(!d.hasAttribute('data-lang-lock')&&(l==='en'||l==='es')){d.setAttribute('data-lang',l);d.setAttribute('lang',l);if(q.has('lang'))localStorage.setItem('fouryou-lang',l);}}catch(e){}})();
@@ -209,7 +211,7 @@ svg{display:block}
 .lang{display:flex;gap:2px;border:1px solid var(--line2);border-radius:8px;padding:2px;position:relative;isolation:isolate}
 .lang::before{content:"";position:absolute;top:2px;bottom:2px;left:2px;width:calc(50% - 3px);border-radius:6px;border:1px solid var(--rule);background:var(--elev);z-index:-1;transition:translate .35s var(--ease)}
 [data-lang="en"] .lang::before{translate:calc(100% + 2px) 0}
-.lang :is(button,a){all:unset;box-sizing:border-box;cursor:pointer;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;color:var(--mut);padding:0 9px;min-height:36px;min-width:38px;display:grid;place-items:center;border-radius:6px;transition:color .3s ease;text-align:center;position:relative}
+.lang :is(button,a){all:unset;box-sizing:border-box;cursor:pointer;font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;color:var(--mut);padding:0 9px;min-height:40px;min-width:38px;display:grid;place-items:center;border-radius:6px;transition:color .3s ease;text-align:center;position:relative}
 .lang :is(button,a)::after{content:"";position:absolute;inset:-4px -2px}
 .lang :is(button,a):focus-visible{outline:2px solid var(--txt);outline-offset:1px}
 [data-lang="es"] .lang [data-lb="es"],[data-lang="en"] .lang [data-lb="en"]{color:var(--txt)}
@@ -323,14 +325,14 @@ svg{display:block}
 .sp-tab .txt{display:flex;flex-direction:column;gap:3px;min-width:0}
 .sp-tab .tn{font-family:var(--f-display);font-weight:600;font-size:14px;color:var(--txt);white-space:nowrap}
 .sp-tab .tn .a{color:var(--ink)}
-.sp-tab .tv{font-family:var(--f-mono);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.sp-tab .tv{font-family:var(--f-mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
 .sp-tab .bar{position:absolute;left:0;right:0;top:-1px;height:2px;background:rgb(var(--hue-rgb));transform:scaleX(0);transform-origin:left}
 .sp-tab.is-on .bar{animation:fyScaleX var(--rot,4.5s) linear both}
 .stage.is-paused .sp-tab.is-on .bar{animation-play-state:paused}
 .stage.is-manual .sp-tab.is-on .bar,.stage.is-still .sp-tab.is-on .bar{animation:none;transform:scaleX(1);opacity:.6}
 .stage-line{position:absolute;left:0;right:0;bottom:0;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(224,90,114,.55),rgba(47,130,240,.55),rgba(168,127,219,.55),rgba(212,160,23,.55),transparent)}
 
-.stage-pause{all:unset;box-sizing:border-box;position:absolute;top:12px;right:12px;z-index:3;width:32px;height:32px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center;color:var(--mut);cursor:pointer;transition:color .3s ease,border-color .3s ease}
+.stage-pause{all:unset;box-sizing:border-box;position:absolute;top:8px;right:8px;z-index:3;width:44px;height:44px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center;color:var(--mut);cursor:pointer;transition:color .3s ease,border-color .3s ease}
 .stage-pause::after{content:"";position:absolute;inset:-6px}
 .stage-pause:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
 @media (hover:hover){.stage-pause:hover{color:var(--txt);border-color:var(--line3)}}
@@ -344,7 +346,7 @@ svg{display:block}
   .sp-sym{width:76px;animation:none}
   .sp-sq{border-radius:20px}
   .sp-copy{gap:8px}
-  .sp-kicker{font-size:10px;letter-spacing:.18em}
+  .sp-kicker{font-size:10px;letter-spacing:.18em;padding-right:40px}
   .sp-wm{font-size:24px}
   .sp-frase{font-size:19px}
   .sp-sub{font-size:.875rem}
@@ -352,7 +354,7 @@ svg{display:block}
   .sp-tab .tv{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
   .sp-tab .tn{font-size:12px}
   .sp-tab .sq{width:36px;height:36px;border-radius:10px}
-  .stage-pause{top:10px;right:10px}
+  .stage-pause{top:6px;right:6px}
 }
 @media (max-width:400px){.sp-tab .tn{font-size:11.5px}.sp-tab .tn .a{display:none}}
 .hero-foot p{font-size:13.5px;color:var(--mut);margin:0}
@@ -408,9 +410,9 @@ svg{display:block}
 .store[href]:not([aria-disabled]):active{scale:.97}
 @media (hover:hover){.store[href]:not([aria-disabled]):hover{border-color:rgba(var(--hue-rgb),.6);background:rgba(var(--hue-rgb),.06)}}
 .store .st{display:flex;flex-direction:column;line-height:1.15}
-.store small{font-size:10.5px;color:var(--mut);letter-spacing:.02em}
+.store small{font-size:11.5px;color:var(--mut);letter-spacing:.02em}
 .store b{font-size:14px;font-weight:600;letter-spacing:-0.01em}
-.store-note{flex-basis:100%;font-family:var(--f-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.store-note{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin-top:26px}
 .room-sync{--hue-rgb:224,90,114;--ink:var(--sync-ink);--acc:var(--sync);background:var(--room-sync)}
 .room-spark{--hue-rgb:47,130,240;--ink:var(--spark-ink);--acc:var(--spark);background:var(--room-spark)}
 .room-orbit{--hue-rgb:168,127,219;--ink:var(--orbit-ink);--acc:var(--orbit);background:var(--room-orbit)}
@@ -549,7 +551,7 @@ svg{display:block}
 .qtext{font-family:var(--f-display);font-weight:600;letter-spacing:-0.01em;font-size:19px;line-height:1.3;color:#EAF2FF;min-height:74px;text-wrap:balance}
 .qfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .lvls{display:flex;gap:8px}
-.lvl{all:unset;box-sizing:border-box;cursor:pointer;position:relative;font-family:var(--f-mono);font-size:10.5px;color:var(--spark-4);border:1px solid rgba(111,168,255,.28);border-radius:8px;padding:0 10px;min-height:32px;display:grid;place-items:center;transition:color .3s ease,border-color .3s ease,background-color .3s ease,scale var(--dur-press) var(--ease-out);letter-spacing:.06em}
+.lvl{all:unset;box-sizing:border-box;cursor:pointer;position:relative;font-family:var(--f-mono);font-size:11.5px;color:var(--spark-4);border:1px solid rgba(111,168,255,.28);border-radius:8px;padding:0 10px;min-height:40px;display:grid;place-items:center;transition:color .3s ease,border-color .3s ease,background-color .3s ease,scale var(--dur-press) var(--ease-out);letter-spacing:.06em}
 .lvl::after{content:"";position:absolute;inset:-6px -4px}
 .lvl:active{scale:.95}
 .lvl:focus-visible{outline:2px solid var(--txt);outline-offset:2px}
@@ -630,7 +632,7 @@ svg{display:block}
 .tgl{all:unset;box-sizing:border-box;cursor:pointer;position:relative;display:flex;gap:8px;align-items:center;min-height:36px;padding:0 2px}
 .tgl::after{content:"";position:absolute;inset:-6px -8px}
 .tgl:focus-visible{outline:2px solid var(--txt);outline-offset:3px;border-radius:6px}
-.tgl .tl{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;color:var(--green);transition:color .25s ease;text-transform:uppercase}
+.tgl .tl{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;color:var(--green);transition:color .25s ease;text-transform:uppercase}
 .tgl .tk{width:30px;height:17px;border-radius:5px;flex:none;background:rgba(168,127,219,.22);border:1px solid var(--orbit-3, #A87FDB);position:relative;transition:background-color .25s ease,border-color .25s ease}
 .tgl .tk i{position:absolute;top:2px;left:2px;width:11px;height:11px;border-radius:3px;background:var(--orbit-3, #A87FDB);transform:translateX(13px);transition:transform .25s var(--ease),background-color .25s ease}
 .tgl[aria-checked="false"] .tl{color:var(--mut)}
@@ -824,9 +826,9 @@ svg{display:block}
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://fouryou.io/#org","name":"FOURYOU Software","alternateName":"FOURYOU","url":"https://fouryou.io/","logo":"https://fouryou.io/icon-512.png","knowsLanguage":["es","en"]},
 {"@type":"WebSite","@id":"https://fouryou.io/#website","url":"https://fouryou.io/","name":"FOURYOU","inLanguage":["en","es"],"publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","@id":"https://fouryou.io/4usync/#app","name":"4U Sync","url":"https://fouryou.io/4usync/","image":"https://fouryou.io/assets/app-4usync-256.png","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"A safe space of coincidences for couples, friends and family: each person privately swipes desire cards and only mutual yeses are revealed.","publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uspark/#app","name":"4U Spark","url":"https://fouryou.io/4uspark/","image":"https://fouryou.io/assets/app-4uspark-256.png","applicationCategory":"GameApplication","operatingSystem":"iOS, Android, Web","description":"A question-card game for truly getting to know someone. Opens and plays in 5 seconds, no account.","publisher":{"@id":"https://fouryou.io/#org"}},
-{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uorbit/#app","name":"4U Orbit","url":"https://fouryou.io/4uorbit/","applicationCategory":"HealthApplication","operatingSystem":"iOS, Android","description":"For couples: it helps the partner understand and anticipate their partner's menstrual cycle and act with empathy.","publisher":{"@id":"https://fouryou.io/#org"}}
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4usync/#app","name":"4U Sync","url":"https://fouryou.io/4usync/","image":"https://fouryou.io/assets/app-4usync-256.png","applicationCategory":"LifestyleApplication","operatingSystem":"iOS, Android","description":"A private space to match with the people you invite: your partner, friends or family. Each person swipes desire cards on their own and only mutual yeses are revealed.","publisher":{"@id":"https://fouryou.io/#org"}},
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uspark/#app","name":"4U Spark","url":"https://fouryou.io/4uspark/","image":"https://fouryou.io/assets/app-4uspark-256.png","applicationCategory":"GameApplication","operatingSystem":"iOS, Android","description":"A question-card game for truly getting to know someone. Opens and plays in 5 seconds, no account.","publisher":{"@id":"https://fouryou.io/#org"}},
+{"@type":"SoftwareApplication","@id":"https://fouryou.io/4uorbit/#app","name":"4U Orbit","url":"https://fouryou.io/4uorbit/","applicationCategory":"HealthApplication","operatingSystem":"iOS, Android","description":"For couples: it estimates which phase of the cycle your partner is in so you know how to be there for her. It can't help you get pregnant or avoid pregnancy.","publisher":{"@id":"https://fouryou.io/#org"}}
 ]}
 </script>
 <script type="speculationrules">{"prefetch":[{"where":{"selector_matches":"a[href^=\"/4u\"], a[href^=\"/legal/\"]"},"eagerness":"moderate"}]}</script>
@@ -888,7 +890,7 @@ svg{display:block}
         <a href="#sync" data-h="sync">Sync</a>
         <a href="#spark" data-h="spark">Spark</a>
         <a href="#orbit" data-h="orbit">Orbit</a>
-        <a href="#proximamente" data-h="gold" data-teaser><span data-l="en">SOON</span></a>
+        <a href="#proximamente" data-h="gold" data-teaser><span data-l="en">THE FOURTH</span></a>
         <span class="nav-ind" id="fy-navind" aria-hidden="true"></span>
       </div>
       <span class="lang" role="group" aria-label="Idioma" data-al-es="Idioma" data-al-en="Language">
@@ -916,7 +918,7 @@ svg{display:block}
       </h1>
     </div>
     <div class="hero-p">
-      <p class="lead"><span data-l="en">An independent studio making apps for what happens between people who love each other: couples, friends, family, the dinner table, the bedroom, the cycle.</span></p>
+      <p class="lead"><span data-l="en">An independent studio making apps for what happens between people who love each other: couples, friends, family, the dinner table and the cycle.</span></p>
       <p class="strong"><span data-l="en">The word that binds it is in the name: 4U = for you.</span></p>
     </div>
   </div>
@@ -952,7 +954,7 @@ svg{display:block}
           <div class="sp-kicker"><span data-l="en">App 03 · Attune</span></div>
           <div class="wm sp-wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</div>
           <p class="sp-frase"><span data-l="en">Learn to be there for her.</span></p>
-          <p class="sp-sub"><span data-l="en">For couples: operational empathy, science-based, with absolute respect for privacy.</span></p>
+          <p class="sp-sub"><span data-l="en">For couples. It calculates an estimate with the calendar method and suggests ideas to be there for your partner. It is not a medical device.</span></p>
           <a class="sp-link" href="#orbit"><span data-l="en">See the app</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a>
         </div>
         <div class="sp-view" aria-hidden="true"><div class="spv-card spv-orbit"><div class="spv-ring"><svg width="64" height="64" viewBox="0 0 112 112"><circle cx="56" cy="56" r="46" stroke="rgba(226,210,247,.14)" stroke-width="9" fill="none"/><circle cx="56" cy="56" r="46" stroke="#CC6A86" stroke-width="9" fill="none" stroke-dasharray="51.6 289" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#5FA88A" stroke-width="9" fill="none" stroke-dasharray="72.3 289" stroke-dashoffset="-51.6" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#E0A85A" stroke-width="9" fill="none" stroke-dasharray="41.3 289" stroke-dashoffset="-123.9" transform="rotate(-90 56 56)"/><circle cx="56" cy="56" r="46" stroke="#8A7FC0" stroke-width="9" fill="none" stroke-dasharray="123.9 289" stroke-dashoffset="-165.2" transform="rotate(-90 56 56)"/><rect x="89" y="25" width="15" height="15" rx="5" fill="#A87FDB" stroke="#E2D2F7" stroke-width="1.2"/></svg><div><div class="spv-ph"><span data-l="en">Follicular</span></div><div class="spv-day"><span data-l="en">DAY 08</span></div></div></div><div class="spv-s"><span data-l="en">Today: offer a quiet plan and keep what soothes her at hand.</span></div></div></div>
@@ -960,7 +962,7 @@ svg{display:block}
       <div class="sp-panel s-gold" role="tabpanel" id="sp-p-gold" aria-labelledby="sp-t-gold" inert data-i="3" data-nosnippet>
         <div class="sp-sym"><span class="sp-halo" aria-hidden="true"></span><span class="sp-sq"><span class="tease" aria-hidden="true"><svg width="150" height="150" aria-hidden="true"><use href="#sym-pine"/></svg></span></span></div>
         <div class="sp-copy">
-          <div class="sp-kicker"><span data-l="en">App 04 · Coming soon</span></div>
+          <div class="sp-kicker"><span data-l="en">App 04 · The fourth light</span></div>
           <div class="wm sp-wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></div>
           <p class="sp-frase" aria-hidden="true" data-nosnippet><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
           <p class="sp-sub"><span data-l="en">The fourth light of the house is already warming up.</span></p>
@@ -974,7 +976,7 @@ svg{display:block}
       <button type="button" class="sp-tab s-sync is-on" role="tab" id="sp-t-sync" aria-selected="true" aria-controls="sp-p-sync" tabindex="0" data-i="0"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-sync"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Sync</span><span class="tv"><span data-l="en">Match</span></span></span><i class="bar" aria-hidden="true"></i></button>
       <button type="button" class="sp-tab s-spark" role="tab" id="sp-t-spark" aria-selected="false" aria-controls="sp-p-spark" tabindex="-1" data-i="1"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-spark"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Spark</span><span class="tv"><span data-l="en">Ignite</span></span></span><i class="bar" aria-hidden="true"></i></button>
       <button type="button" class="sp-tab s-orbit" role="tab" id="sp-t-orbit" aria-selected="false" aria-controls="sp-p-orbit" tabindex="-1" data-i="2"><span class="sq"><svg width="30" height="30" aria-hidden="true"><use href="#sym-orbit"/></svg></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</span><span class="tv"><span data-l="en">Attune</span></span></span><i class="bar" aria-hidden="true"></i></button>
-      <button type="button" class="sp-tab s-gold" role="tab" id="sp-t-gold" aria-selected="false" aria-controls="sp-p-gold" tabindex="-1" data-i="3" data-teaser><span class="sq"><span class="tease" style="filter:blur(5px);animation:none" aria-hidden="true"><svg width="30" height="30" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="tv"><span data-l="en">Coming soon</span></span></span><i class="bar" aria-hidden="true"></i></button>
+      <button type="button" class="sp-tab s-gold" role="tab" id="sp-t-gold" aria-selected="false" aria-controls="sp-p-gold" tabindex="-1" data-i="3" data-teaser><span class="sq"><span class="tease" style="filter:blur(5px);animation:none" aria-hidden="true"><svg width="30" height="30" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="txt"><span class="tn"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="tv"><span data-l="en">The fourth light</span></span></span><i class="bar" aria-hidden="true"></i></button>
     </div>
     <div class="stage-line" aria-hidden="true"></div>
   </div>
@@ -998,18 +1000,18 @@ svg{display:block}
           <div class="win win-sync" id="win-sync">
             <div class="sb" aria-hidden="true" data-nosnippet><span>19:24</span><span class="bat" style="--b:4px"></span></div>
             <div class="apph"><div class="wm"><span class="a" style="color:var(--sync)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Sync</i></div><div class="tag"><span data-l="en">Discover what you both want.</span></div></div>
-            <div class="modes" role="radiogroup" aria-label="Modo" id="sy-modes" data-al-es="Modo" data-al-en="Mode">
+            <div class="modes" role="radiogroup" aria-label="Modo de Sync" id="sy-modes" data-al-es="Modo de Sync" data-al-en="Sync mode">
               <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" style="--mc:var(--sync-3)"><span class="t"><i></i><span data-l="en">Couple</span></span><span class="s"><span data-l="en">Dates, plans and intimacy</span></span></button>
               <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" style="--mc:var(--sync-amigos)"><span class="t"><i></i><span data-l="en">Friends</span></span><span class="s"><span data-l="en">Plans that finally happen</span></span></button>
               <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" style="--mc:var(--sync-familia)"><span class="t"><i></i><span data-l="en">Family</span></span><span class="s"><span data-l="en">Rituals and time together</span></span></button>
             </div>
             <div class="deck-zone">
             <div class="deck" id="sy-deck" tabindex="0" role="group" aria-label="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-es="Carta de deseo. Desliza a la derecha para decir sí, a la izquierda para pasar. Las flechas del teclado también funcionan." data-al-en="Desire card. Swipe right to say yes, left to pass. Arrow keys work too.">
-              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Nobody sees your swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
-              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Nobody sees your swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
-              <article class="dcard"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Nobody sees your swipes.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
+              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Others don't see what you choose.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
+              <article class="dcard" aria-hidden="true"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face" data-nosnippet><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Others don't see what you choose.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
+              <article class="dcard"><div class="back"><svg width="72" height="72"><use href="#sym-sync"/></svg></div><div class="face"><div class="dhead"><span class="dlbl"><span data-l="en">Desire card</span></span><span class="dchip" aria-hidden="true"><span data-l="en">Mutual yes</span></span></div><div class="dmid"><span class="dico" aria-hidden="true"></span><div class="dtitle"><span data-l="en">A date, no phones</span></div></div><div class="dsub"><span data-l="en">Only mutual yeses are revealed. Others don't see what you choose.</span></div></div><span class="stamp yes" aria-hidden="true"><span data-l="en">Yes</span></span><span class="stamp no" aria-hidden="true"><span data-l="en">Pass</span></span></article>
               <span class="hint-ptr" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-mano"/></svg></span>
-              <div class="deck-toast" id="sy-toast" aria-hidden="true"><span data-l="en">Nobody sees your swipes.</span></div>
+              <div class="deck-toast" id="sy-toast" aria-hidden="true"><span data-l="en">Others don't see what you choose.</span></div>
             </div>
             <div class="deck-acts" id="sy-acts"><button type="button" id="sy-no" aria-label="Paso" data-al-es="Paso" data-al-en="Pass"><span data-l="en">Pass</span></button><button type="button" id="sy-yes" aria-label="Sí" data-al-es="Sí" data-al-en="Yes"><span data-l="en">Yes</span></button></div>
               <p class="sr-only" id="sy-live" role="status"></p>
@@ -1020,17 +1022,13 @@ svg{display:block}
           </div>
         </div>
       </div>
-      <p class="lead room-p rv-3"><span data-l="en">Not a dating app: a safe space of coincidences for couples, friends and family. Each person privately swipes desire cards — dates, trips, plans, couple intimacy (18+) — and only mutual yeses are revealed.</span></p>
+      <p class="lead room-p rv-3"><span data-l="en">Not a dating app: a private space to match with the people you invite: your partner, friends or family. Each person swipes idea cards on their own: dates, trips, plans and, only if everyone is over 18 and turns it on, adult topics. Only mutual yeses are revealed.</span></p>
       <div class="traits">
-        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">Anonymous until the match</span></b><span class="d"><span data-l="en">Your own cards: propose what you never dare to say — anonymous until the match. Nobody sees your swipes.</span></span></div></div>
+        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">Anonymous until the match</span></b><span class="d"><span data-l="en">Your own cards: propose what you never dare to say — anonymous until the match. Others don't see what you choose.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="en">From match to plan</span></b><span class="d"><span data-l="en">Private swipe → mutual match → guided conversation → make it real → log it in the Our story journal.</span></span></div></div>
-        <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="en">Free where it matters</span></b><span class="d"><span data-l="en">Seeing a match, reading it and talking it out is free, always. Lifetime: One payment — no subscription.</span></span></div></div>
+        <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="en">The essentials, included</span></b><span class="d"><span data-l="en">Seeing a match, reading it and talking it out is always included, at no cost. Lifetime: One payment — no subscription.</span></span></div></div>
       </div>
-      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="sync"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="en">Download on the</span></small><b>App Store</b></span></a>
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="sync"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="en">Get it on</span></small><b>Google Play</b></span></a>
-        <span class="store-note"><span data-l="en">Coming soon to the stores</span></span>
-      </div>
+      <p class="store-note rv-3"><span data-l="en">Android first; iPhone next.</span></p>
     </div>
   </div>
 </section>
@@ -1050,7 +1048,7 @@ svg{display:block}
             <div class="sb" aria-hidden="true" data-nosnippet><span>21:07</span><span class="bat" style="--b:5px"></span></div>
             <div class="apph"><div class="wm"><span class="a" style="color:var(--spark)"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span><i>Spark</i></div><div class="tag"><span data-l="en">Light up the conversation.</span></div></div>
             <div class="wlabel"><span data-l="en">Who are you playing with?</span></div>
-            <div class="modes grid" role="radiogroup" aria-label="Modo" id="sp-modes" data-al-es="Modo" data-al-en="Mode">
+            <div class="modes grid" role="radiogroup" aria-label="Modo de Spark" id="sp-modes" data-al-es="Modo de Spark" data-al-en="Spark mode">
               <button type="button" class="mode" role="radio" aria-checked="true" data-mode="0" data-q="0" style="--mc:var(--spark-3)"><span class="t"><i></i><span data-l="en">Party</span></span><span class="s"><span data-l="en">Big group, dares and never-have-I-ever</span></span></button>
               <button type="button" class="mode" role="radio" aria-checked="false" data-mode="1" data-q="2" style="--mc:var(--spark-pareja)"><span class="t"><i></i><span data-l="en">Couple</span></span><span class="s"><span data-l="en">A date, after dinner or a lifetime</span></span></button>
               <button type="button" class="mode" role="radio" aria-checked="false" data-mode="2" data-q="1" style="--mc:var(--spark-amigos)"><span class="t"><i></i><span data-l="en">Friends</span></span><span class="s"><span data-l="en">The pregame and the confessions</span></span></button>
@@ -1066,7 +1064,7 @@ svg{display:block}
                 </div>
                 <div class="qmid"><span class="qico" id="sp-ico" aria-hidden="true"></span><div class="qtext" id="sp-q"><span data-l="en">Who sings the loudest the lyrics they know the worst?</span></div></div>
                 <div class="qfoot">
-                  <div class="lvls" role="radiogroup" aria-label="Nivel" id="sp-lvls" data-al-es="Nivel" data-al-en="Level">
+                  <div class="lvls" role="radiogroup" aria-label="Nivel de Spark" id="sp-lvls" data-al-es="Nivel de Spark" data-al-en="Spark level">
                     <button type="button" class="lvl" role="radio" aria-checked="true" data-lvl="0"><span data-l="en">Mild</span></button>
                     <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="1"><span data-l="en">Medium</span></button>
                     <button type="button" class="lvl" role="radio" aria-checked="false" data-lvl="2"><span data-l="en">Intense</span></button>
@@ -1089,16 +1087,11 @@ svg{display:block}
       </div>
       <p class="lead room-p rv-3"><span data-l="en">A question-card game for truly getting to know someone — at a party, on a date, over family dinner or as a couple. Opens and plays in 5 seconds, no account; the phone goes to the center of the table or passes hand to hand.</span></p>
       <div class="traits">
-        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">Emotional escalation</span></b><span class="d"><span data-l="en">Thousands of questions per category, in Mild → Medium → Intense levels — the principle behind Aron's 36 questions.</span></span></div></div>
+        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">Emotional escalation</span></b><span class="d"><span data-l="en">Thousands of questions, in three levels: Mild, Medium and Intense.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="en">One minute per question</span></b><span class="d"><span data-l="en">The timer exists because the app wins when you put the phone down. If it sounds like an exam, it's wrong.</span></span></div></div>
         <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="en">The nights remain</span></b><span class="d"><span data-l="en">Never Have I Ever, Truth or Dare, and every night saved as a thread. Also on web, besides iOS and Android.</span></span></div></div>
       </div>
-      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="en">Download on the</span></small><b>App Store</b></span></a>
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="en">Get it on</span></small><b>Google Play</b></span></a>
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="web" data-app="spark"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i4u-web"/></svg><span class="st"><small><span data-l="en">Play on the</span></small><b>Web</b></span></a>
-        <span class="store-note"><span data-l="en">Coming soon to the stores</span></span>
-      </div>
+      <p class="store-note rv-3"><span data-l="en">Android first; iPhone next.</span></p>
     </div>
   </div>
 </section>
@@ -1157,17 +1150,13 @@ svg{display:block}
           </div>
         </div>
       </div>
-      <p class="lead room-p rv-3"><span data-l="en">For couples: it helps the partner understand and anticipate their partner's menstrual cycle and act with empathy — what plan to suggest, when to care, when to give space. Not a medical app nor a cold clinical diary: operational empathy, science-based.</span></p>
+      <p class="lead room-p rv-3"><span data-l="en">For couples. It estimates which phase of the cycle your partner is in so you know how to be there for her, using the calendar method. It is not a medical device: it can't help you get pregnant or avoid pregnancy, and it doesn't replace a health professional.</span></p>
       <div class="traits">
-        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">She rules</span></b><span class="d"><span data-l="en">Whoever tracks their cycle owns their data completely: they decide what to share, field by field, revocable in an instant. Privacy is never premium.</span></span></div></div>
+        <div class="trait rv"><span class="l">A</span><div><b><span data-l="en">She rules</span></b><span class="d"><span data-l="en">Whoever tracks their cycle decides what to share, field by field, and can take it back any time from Settings. The controls over what your partner sees are in every version.</span></span></div></div>
         <div class="trait rv-1"><span class="l">B</span><div><b><span data-l="en">Honesty first</span></b><span class="d"><span data-l="en">An honest symmetric mode for the partner: it never fakes a male period. And it never claims she will feel X — ask her how she feels today.</span></span></div></div>
         <div class="trait rv-2"><span class="l">C</span><div><b><span data-l="en">For both</span></b><span class="d"><span data-l="en">One Lifetime unlocks it for both — Unlock for the two of you: a gift for the relationship.</span></span></div></div>
       </div>
-      <div class="stores rv-3" role="group" aria-label="Descargar" data-al-es="Descargar" data-al-en="Download">
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="ios" data-app="orbit"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.71-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.11 8.8.73 1.06 1.6 2.25 2.75 2.21 1.1-.05 1.52-.71 2.85-.71 1.33 0 1.71.71 2.88.69 1.19-.02 1.94-1.08 2.67-2.14.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.35-3.56ZM14.2 6.13c.61-.74 1.02-1.76.91-2.78-.88.04-1.94.58-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.24Z"/></svg><span class="st"><small><span data-l="en">Download on the</span></small><b>App Store</b></span></a>
-        <a class="store" href="#" role="button" aria-disabled="true" data-store="android" data-app="orbit"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5v17l13.5-8.5L5 3.5Z"/><path d="M5 3.5 15.2 13.7M5 20.5l10.2-10.2"/></svg><span class="st"><small><span data-l="en">Get it on</span></small><b>Google Play</b></span></a>
-        <span class="store-note"><span data-l="en">Coming soon to the stores</span></span>
-      </div>
+      <p class="store-note rv-3"><span data-l="en">Android first; iPhone next.</span></p>
     </div>
   </div>
 </section>
@@ -1190,7 +1179,7 @@ svg{display:block}
         <div class="gcard"><div class="g1">— · —— · ——</div><div class="g2">—— ——— ————</div><div class="g3"><span>———</span><span>———</span><span class="p">———</span></div></div>
         <div class="row" style="text-align:left;font-size:12px;color:var(--mut)">———— ——— ————— ———</div>
       </div>
-      <div class="chip"><span><span data-l="en">Very soon</span></span></div>
+      <div class="chip"><span><span data-l="en">The fourth light</span></span></div>
     </div>
   </div>
 </section>
@@ -1202,12 +1191,11 @@ svg{display:block}
     <p class="lead rv-2"><span data-l="en">Six principles. Not slogans on a wall: each one is backed by real decisions inside the apps.</span></p>
   </div>
   <div class="prin-list">
-    <article class="pr rv"><span class="n">01</span><div><h3><span data-l="en">Privacy is the mechanic, not the fine print.</span></h3><p><span data-l="en">In <span class="a-sync">Sync</span> nobody sees your swipes: only what both marked is revealed. In <span class="a-orbit">Orbit</span>, whoever tracks their cycle rules field by field, revocable instantly — and privacy is never premium. <span class="a-spark">Spark</span> plays without an account, offline.</span></p></div></article>
-    <article class="pr rv"><span class="n">02</span><div><h3><span data-l="en">One-time payment, no subscription.</span></h3><p><span data-l="en">One payment — no subscription is, word for word, the headline of our purchase screen. You pay once, and nothing that makes the product what it is sits behind it: seeing a match, reading it and talking it over in Sync is always free.</span></p></div></article>
-    <article class="pr rv"><span class="n">03</span><div><h3><span data-l="en">No tricks.</span></h3><p><span data-l="en">No punitive streaks, no come back tomorrow, no invented numbers, no manipulative celebrations. Sync's teasers are always real; Orbit never claims she will feel X.</span></p></div></article>
+    <article class="pr rv"><span class="n">01</span><div><h3><span data-l="en">Privacy is built into the mechanics.</span></h3><p><span data-l="en">In <span class="a-sync">Sync</span> others don't see what you choose: only what everyone wants is revealed. In <span class="a-orbit">Orbit</span>, whoever tracks their cycle decides what to share, field by field, and can take it back any time; those controls are in every version. <span class="a-spark">Spark</span> plays without an account.</span></p></div></article>
+    <article class="pr rv"><span class="n">02</span><div><h3><span data-l="en">One-time payment, no subscription.</span></h3><p><span data-l="en">One payment — no subscription is, word for word, the headline of our purchase screen. The free version includes ads and daily limits; the one-time payment removes them and opens the full catalog. Seeing a match, reading it and talking it over in Sync is always included, at no cost.</span></p></div></article>
+    <article class="pr rv"><span class="n">03</span><div><h3><span data-l="en">No tricks.</span></h3><p><span data-l="en">No punitive streaks, no come back tomorrow, no invented numbers, no manipulative celebrations. Sync's notices are based on your own matches; Orbit never claims she will feel X.</span></p></div></article>
     <article class="pr rv"><span class="n">04</span><div><h3><span data-l="en">Built to put the phone down.</span></h3><p><span data-l="en">Spark gives each question one minute because the app wins when you put the phone down. Sync turns every match into a dated plan and an entry in the Our story journal. Orbit turns a phase into an action for today.</span></p></div></article>
-    <article class="pr rv"><span class="n">05</span><div><h3><span data-l="en">Suggestive, never explicit.</span></h3><p><span data-l="en">Everything intimate is written so it can be read aloud in a bar. Zero anatomy, zero vulgarity, zero corniness.</span></p></div></article>
-    <article class="pr rv"><span class="n">06</span><div><h3><span data-l="en">One design house.</span></h3><p><span data-l="en">All four share geometry — softened, never round —, dark theme by default and a single hue per app, with green reserved for status. Bilingual ES/EN, for everyone, everywhere.</span></p></div></article>
+    <article class="pr rv"><span class="n">05</span><div><h3><span data-l="en">One design house.</span></h3><p><span data-l="en">All four share geometry — softened, never round —, dark theme by default and a single hue per app, with green reserved for status. Bilingual ES/EN, for everyone, everywhere.</span></p></div></article>
   </div>
 </section>
 
@@ -1222,7 +1210,7 @@ svg{display:block}
       <div class="h-body" id="h-b-sync">
         <p class="h-frase"><span data-l="en">The app that says what you don’t dare to say.</span></p>
         <p class="h-sub"><span data-l="en">Couples, friends and family. Only mutual yeses are revealed.</span></p>
-        <div class="h-foot"><div class="h-av">iOS · Android</div><a class="h-go" href="#sync"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
+        <div class="h-foot"><div class="h-av"><span data-l="en">Android first; iPhone next</span></div><a class="h-go" href="#sync"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
       </div>
     </div>
     <div class="hroom r-spark" data-i="1">
@@ -1231,7 +1219,7 @@ svg{display:block}
       <div class="h-body" id="h-b-spark">
         <p class="h-frase"><span data-l="en">The question that changes the night.</span></p>
         <p class="h-sub"><span data-l="en">Party, date, after dinner or as a couple. No account, in 5 seconds.</span></p>
-        <div class="h-foot"><div class="h-av">iOS · Android · Web</div><a class="h-go" href="#spark"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
+        <div class="h-foot"><div class="h-av"><span data-l="en">Android first; iPhone next</span></div><a class="h-go" href="#spark"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
       </div>
     </div>
     <div class="hroom r-orbit" data-i="2">
@@ -1239,22 +1227,22 @@ svg{display:block}
       <button type="button" class="h-top" aria-expanded="false" aria-controls="h-b-orbit"><span class="h-ic"><svg width="64" height="64" aria-hidden="true"><use href="#sym-orbit"/></svg></span><span class="h-name"><span class="wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</span><span class="h-verb"><span data-l="en">Attune</span></span></span></button>
       <div class="h-body" id="h-b-orbit">
         <p class="h-frase"><span data-l="en">Learn to be there for her.</span></p>
-        <p class="h-sub"><span data-l="en">For couples: operational empathy, science-based.</span></p>
-        <div class="h-foot"><div class="h-av">iOS · Android</div><a class="h-go" href="#orbit"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
+        <p class="h-sub"><span data-l="en">For couples. It calculates an estimate with the calendar method and suggests ideas to be there for your partner. It is not a medical device.</span></p>
+        <div class="h-foot"><div class="h-av"><span data-l="en">Android first; iPhone next</span></div><a class="h-go" href="#orbit"><span data-l="en">Enter the room</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
       </div>
     </div>
     <div class="hroom r-gold" data-i="3" data-teaser>
       <span class="h-glow" aria-hidden="true"></span>
-      <button type="button" class="h-top" aria-expanded="false" aria-controls="h-b-gold"><span class="h-ic"><span class="tease" aria-hidden="true"><svg width="64" height="64" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="h-name"><span class="wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="h-verb"><span data-l="en">Coming soon</span></span></span></button>
+      <button type="button" class="h-top" aria-expanded="false" aria-controls="h-b-gold"><span class="h-ic"><span class="tease" aria-hidden="true"><svg width="64" height="64" aria-hidden="true"><use href="#sym-pine"/></svg></span></span><span class="h-name"><span class="wm"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span class="blur" aria-hidden="true" data-nosnippet>Xxxx</span></span><span class="h-verb"><span data-l="en">The fourth light</span></span></span></button>
       <div class="h-body" id="h-b-gold" data-nosnippet>
         <p class="h-frase" aria-hidden="true" data-nosnippet><span class="blur" aria-hidden="true">—— ——— —— ———.</span></p>
         <p class="h-sub"><span data-l="en">The fourth light of the house is already warming up.</span></p>
-        <div class="h-foot"><div class="h-av"><span data-l="en">Very soon</span></div><a class="h-go" href="#proximamente" data-teaser><span data-l="en">Take a peek</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
+        <div class="h-foot"><div class="h-av"><span data-l="en">On its way</span></div><a class="h-go" href="#proximamente" data-teaser><span data-l="en">Take a peek</span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><use href="#i4u-chevron"/></svg></a></div>
       </div>
     </div>
     <span class="h-core" aria-hidden="true"><svg viewBox="0 0 64 64" focusable="false"><use href="#sym-4u-lights"/></svg></span>
   </div>
-  <p class="casa-out rv-2"><span data-l="en">The first three lights are coming soon to the App Store and Google Play; Spark can also be played on the web.</span></p>
+  <p class="casa-out rv-2"><span data-l="en">The first three lights come out on Android first, then on iPhone.</span></p>
 </section>
 
 <section id="faq" class="faq" data-hue="var(--mut)" data-nav="">
@@ -1263,13 +1251,13 @@ svg{display:block}
     <h2 class="display rv-1"><span data-l="en">Questions, no fine print.</span></h2>
   </div>
   <div class="faq-list">
-      <details class="qa" name="faq"><summary><span data-l="en">How much do they cost?</span></summary><p><span data-l="en">One-time payment, no subscription: you pay once, and nothing that makes the product what it is sits behind it. Seeing a match, reading it and talking it over in Sync is always free, and in Orbit one Lifetime unlocks it for both of you.</span></p></details>
-      <details class="qa" name="faq"><summary><span data-l="en">Is Sync a dating app?</span></summary><p><span data-l="en">No. It is a safe space of coincidences for couples, friends and family: each person privately swipes desire cards and only mutual yeses are revealed. Nobody sees your swipes.</span></p></details>
-      <details class="qa" name="faq"><summary><span data-l="en">Is there adult content?</span></summary><p><span data-l="en">Intimate content is only for over-18s, and it is written so it can be read aloud in a bar: suggestive, never explicit. Zero anatomy, zero vulgarity.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">How much do they cost?</span></summary><p><span data-l="en">One-time payment, no subscription. The free version includes ads and daily limits; the one-time payment removes them and opens the full catalog. Seeing a match, reading it and talking it over in Sync is always included, at no cost, and in Orbit one Lifetime unlocks it for both of you.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">Is Sync a dating app?</span></summary><p><span data-l="en">No. It is a private space to match with the people you invite: your partner, friends or family. Each person swipes desire cards on their own and only mutual yeses are revealed. Others don't see what you choose.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">Is there adult content?</span></summary><p><span data-l="en">Adult content is only turned on if you confirm you are 18 or older, and only when everyone in the connection turns it on.</span></p></details>
       <details class="qa" name="faq"><summary><span data-l="en">Do I need an account to play Spark?</span></summary><p><span data-l="en">No. It opens and plays in 5 seconds, no account; the phone goes to the center of the table or passes hand to hand.</span></p></details>
-      <details class="qa" name="faq"><summary><span data-l="en">Who decides what is shared in Orbit?</span></summary><p><span data-l="en">Whoever tracks their cycle. They own their data completely: they decide what to share, field by field, revocable in an instant. Privacy is never premium.</span></p></details>
-      <details class="qa" name="faq"><summary><span data-l="en">Is Orbit a medical app?</span></summary><p><span data-l="en">No. It is operational empathy, science-based: it helps the partner understand and anticipate the cycle. What it shows is an estimate, not a diagnosis or a method of contraception.</span></p></details>
-      <details class="qa" name="faq"><summary><span data-l="en">When can I download them?</span></summary><p><span data-l="en">Coming soon to the stores. All of them arrive bilingual, in Spanish and English.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">Who decides what is shared in Orbit?</span></summary><p><span data-l="en">Whoever tracks their cycle. They decide what to share, field by field, and can take it back any time from Settings. The controls over what your partner sees are in every version.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">Is Orbit a medical app?</span></summary><p><span data-l="en">No. It calculates an estimate with the calendar method and suggests ideas to be there for your partner. It is not a medical device. What it shows is not a diagnosis or a method of contraception.</span></p></details>
+      <details class="qa" name="faq"><summary><span data-l="en">When can I download them?</span></summary><p><span data-l="en">First on Android, then on iPhone. All of them arrive bilingual, in Spanish and English.</span></p></details>
       <details class="qa" name="faq"><summary><span data-l="en">Where are privacy and help?</span></summary><p><span data-l="en">Each app has its privacy policy, terms, help and account deletion under <a href="/legal/#en">Legal and support</a>. You can also write to <a href="mailto:soporte@fouryou.io">soporte@fouryou.io</a>.</span></p></details>
   </div>
 </section>
@@ -1288,7 +1276,7 @@ svg{display:block}
         <a href="/4usync/#en" data-h="sync"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Sync</a>
         <a href="/4uspark/#en" data-h="spark"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Spark</a>
         <a href="/4uorbit/#en" data-h="orbit"><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> Orbit</a>
-        <a href="#proximamente" data-h="gold" data-teaser><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span data-l="en">coming soon</span></a>
+        <a href="#proximamente" data-h="gold" data-teaser><span class="a"><svg class="m4u" aria-hidden="true" focusable="false"><use href="#sym-4u-wm"/></svg><span class="sr-only">4U</span></span> <span data-l="en">the fourth light</span></a>
       </div>
       <div class="foot-col">
         <div class="h"><span data-l="en">Availability</span></div>
@@ -1614,7 +1602,7 @@ svg{display:block}
       setText($('.dtitle', card), c[0], c[1]);
       useIcon($('.dico', card), 'di-' + c[2]);
       if (card.classList.contains('is-match')) setText($('.dsub', card), 'Solo lo que ambos marcaron se revela.', 'Only what both of you marked is revealed.');
-      else setText($('.dsub', card), 'Solo se revelan los sí mutuos. Nadie ve tus swipes.', 'Only mutual yeses are revealed. Nobody sees your swipes.');
+      else setText($('.dsub', card), 'Solo se revelan los sí mutuos. Los demás no ven lo que eliges.', "Only mutual yeses are revealed. Others don't see what you choose.");
       var chip = $('.dchip', card); if (chip) chip.setAttribute('aria-hidden', String(!card.classList.contains('is-match')));
     }
     function stamps(card, dx) {
@@ -1662,7 +1650,7 @@ svg{display:block}
         applyLabels(nt); syncAria();
         var cc = CARDS[mode][ci[mode] % CARDS[mode].length], live = $('#sy-live'), en = isEn();
         var msg = state === 'match' ? (en ? 'Mutual yes: ' + cc[1] + '.' : 'Sí mutuo: ' + cc[0] + '.')
-          : (wasDesire && dir < 0 ? (en ? 'Pass. Nobody sees your swipes. ' : 'Paso. Nadie ve tus swipes. ') : '') + (en ? 'Next card: ' + cc[1] + '.' : 'Siguiente carta: ' + cc[0] + '.');
+          : (wasDesire && dir < 0 ? (en ? "Pass. Others don't see what you choose. " : 'Paso. Los demás no ven lo que eliges. ') : '') + (en ? 'Next card: ' + cc[1] + '.' : 'Siguiente carta: ' + cc[0] + '.');
         if (live) { live.textContent = ''; setTimeout(function () { live.textContent = msg; }, 50); }
         void c.offsetWidth; c.style.transition = ''; c.style.opacity = '';
         busy = false;
